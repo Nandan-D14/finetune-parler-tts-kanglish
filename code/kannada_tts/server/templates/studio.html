@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kannada Parler-TTS V5 — Human &amp; Dynamic Voice Studio</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --panel: #1e293b;
+    --panel-alt: #0b1324;
+    --border: #334155;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --accent-hover: #0ea5e9;
+    --ok: #22c55e;
+    --warn: #f59e0b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Kannada", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+  }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 20px; }
+  header {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+    gap: 12px; padding-bottom: 16px; border-bottom: 1px solid var(--border); margin-bottom: 20px;
+  }
+  h1 { font-size: 1.35rem; margin: 0; }
+  .sub { color: var(--muted); font-size: 0.88rem; margin-top: 2px; }
+  .pill {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 999px;
+    padding: 6px 12px; font-size: 0.8rem; color: var(--muted);
+  }
+  .grid { display: grid; grid-template-columns: 1.25fr 0.95fr; gap: 18px; }
+  @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+  .card {
+    background: var(--panel); border: 1px solid var(--border);
+    border-radius: 12px; padding: 18px;
+  }
+  .tabs { display: flex; gap: 8px; margin-bottom: 14px; }
+  .tab-btn {
+    background: var(--panel-alt); color: var(--muted); border: 1px solid var(--border);
+    padding: 8px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 0.88rem;
+  }
+  .tab-btn.active { background: var(--accent); color: #082f49; border-color: var(--accent); }
+  label { display: block; font-size: 0.82rem; color: var(--muted); margin-bottom: 5px; font-weight: 600; }
+  select, input[type="number"], textarea {
+    width: 100%; background: var(--panel-alt); color: var(--text);
+    border: 1px solid var(--border); border-radius: 8px; padding: 9px 11px; font-size: 0.95rem;
+  }
+  textarea { min-height: 145px; resize: vertical; font-family: inherit; line-height: 1.6; }
+  .row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 12px; }
+  .row3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 12px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 12px; }
+  .chip {
+    background: #172554; color: #bae6fd; border: 1px solid #1d4ed8;
+    border-radius: 6px; padding: 4px 9px; font-size: 0.78rem; cursor: pointer;
+  }
+  .chip:hover { background: #1e3a8a; }
+  .preset-chip {
+    background: var(--panel-alt); color: var(--muted); border: 1px solid var(--border);
+    border-radius: 6px; padding: 4px 9px; font-size: 0.78rem; cursor: pointer;
+  }
+  .preset-chip:hover { color: var(--text); border-color: var(--accent); }
+  .primary-btn {
+    width: 100%; margin-top: 14px; padding: 12px; border: none; border-radius: 9px;
+    background: var(--accent); color: #082f49; font-weight: 700; font-size: 0.98rem; cursor: pointer;
+  }
+  .primary-btn:hover { background: var(--accent-hover); }
+  .primary-btn:disabled { opacity: 0.55; cursor: wait; }
+  .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 12px 0; }
+  .kpi {
+    background: var(--panel-alt); border: 1px solid var(--border); border-radius: 8px; padding: 10px;
+  }
+  .kpi .v { font-size: 1.15rem; font-weight: 700; }
+  .kpi .k { font-size: 0.75rem; color: var(--muted); }
+  audio { width: 100%; margin-top: 6px; }
+  .seg-list { display: flex; flex-direction: column; gap: 10px; margin-top: 12px; max-height: 410px; overflow-y: auto; }
+  .seg {
+    background: var(--panel-alt); border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px;
+    font-size: 0.85rem;
+  }
+  .seg-top { display: flex; justify-content: space-between; gap: 8px; margin-bottom: 5px; font-size: 0.78rem; color: var(--muted); }
+  .badge { padding: 2px 7px; border-radius: 4px; font-weight: 700; background: #1e3a8a; color: #bfdbfe; }
+  .cer-good { color: var(--ok); font-weight: 700; }
+  .cer-mid { color: var(--warn); font-weight: 700; }
+  .check-row { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-size: 0.86rem; }
+  .check-row input { width: auto; }
+  pre {
+    background: var(--panel-alt); border: 1px solid var(--border); border-radius: 8px;
+    padding: 10px; overflow-x: auto; font-size: 0.78rem; color: #cbd5e1;
+  }
+  .dl-link {
+    display: inline-block; margin-top: 8px; color: var(--accent); font-size: 0.85rem; text-decoration: none;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Indic Parler-TTS V5 — Kannada &amp; Kanglish Human Voice Studio</h1>
+      <div class="sub">Real Bangalore Human Voices • Dynamic Pace &amp; Projection Tags • Live Whisper Kannada ASR Pronunciation Gate</div>
+    </div>
+    <div id="healthPill" class="pill">Checking GPU &amp; model...</div>
+  </header>
+
+  <div class="grid">
+    <div class="card">
+      <div class="tabs">
+        <button id="tabSingle" class="tab-btn active" type="button">Single Voice + Dynamic Tags</button>
+        <button id="tabDialogue" class="tab-btn" type="button">Multi-Speaker Conversation</button>
+      </div>
+
+      <div id="singlePane">
+        <div class="row">
+          <div>
+            <label for="speakerSel">Speaker Voice</label>
+            <select id="speakerSel">
+              <option value="Bhavana">Bhavana — Calm Crisp Bangalore Female (Best CER)</option>
+              <option value="Nandini">Nandini — Lively Young Bangalore Female</option>
+              <option value="Karthik">Karthik — Warm Urban Kannada Male</option>
+              <option value="Darshan">Darshan — Expressive Male Storyteller</option>
+              <option value="Anu">Anu — Studio Female</option>
+              <option value="Suresh">Suresh — Studio Male</option>
+            </select>
+          </div>
+          <div>
+            <label for="styleSel">Speaking Mode</label>
+            <select id="styleSel">
+              <option value="auto_dynamic">Auto Dynamic (~75% Natural + Context Shifts)</option>
+              <option value="natural">Natural Everyday Conversation</option>
+              <option value="fast">Slightly Fast / Brisk Pace</option>
+              <option value="slow">Slightly Slow / Deliberate Pace</option>
+              <option value="loud">Loud / Calling Out Projection</option>
+              <option value="soft">Soft / Gentle Calm Voice</option>
+              <option value="happy">Happy / Cheerful</option>
+              <option value="sad">Sad / Emotional</option>
+              <option value="anger">Anger / Firm Frustration</option>
+              <option value="surprise">Surprise / Amazed</option>
+              <option value="fear">Fear / Urgent</option>
+            </select>
+          </div>
+        </div>
+
+        <label>1-Click Presets</label>
+        <div class="chips" id="presetBar"></div>
+
+        <label for="ttsText">Kannada / Kanglish Prompt (click tag chips below to insert at cursor)</label>
+        <div class="chips" id="tagBar"></div>
+        <textarea id="ttsText">[normal] ನಮಸ್ಕಾರ ಸ್ನೇಹಿತರೆ, ಇವತ್ತು ಬೆಂಗಳೂರಿನ ಟ್ರಾಫಿಕ್ ಮತ್ತೆ ನಮ್ಮ ಕೆಲಸದ ಬಗ್ಗೆ ಸಹಜವಾಗಿ ಮಾತಾಡೋಣ. [fast] ಆಫೀಸ್‌ಗೆ late ಆಗುತ್ತೆ ಅಂತ ಗೊತ್ತಾದ್ರೆ ಎಷ್ಟೊಂದು ಗಡಿಬಿಡಿ ಆಗುತ್ತೆ ಅಲ್ವಾ! [loud] ಏಯ್ ರಾಜು, ನಿಲ್ಲಿಸು ಗಾಡಿನ, ಮುಂದೆ ಸಿಗ್ನಲ್ ರೆಡ್ ಆಗಿದೆ!! [pause:0.4] [slow] ಅದಕ್ಕೇ ಹೇಳೋದು, ರಸ್ತೆಯಲ್ಲಿ ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ಮತ್ತು ಜಾಗ್ರತೆಯಿಂದ ಹೋಗೋದು ತುಂಬಾ ಮುಖ್ಯ.</textarea>
+      </div>
+
+      <div id="dialoguePane" style="display:none;">
+        <label for="dialogueText">Multi-Speaker Script (one turn per line as <code>Speaker: Kannada/Kanglish text</code>)</label>
+        <textarea id="dialogueText" style="min-height:220px;">Karthik: [normal] ನಮಸ್ಕಾರ ಮೇಡಂ, ನಾನು ಕಾರ್ತಿಕ್ ಮಾತಾಡ್ತಿದ್ದೀನಿ ಕರ್ನಾಟಕ ಫೈನಾನ್ಸ್ ಬ್ಯಾಂಕ್ ಕಡೆಯಿಂದ. ಇವಾಗ ಮಾತಾಡೋಕೆ ಎರಡು ನಿಮಿಷ free time ಇದೆಯಾ ಮೇಡಂ?
+Bhavana: [normal] ನಮಸ್ಕಾರ ಕಾರ್ತಿಕ್ ಅವರೇ, ಹೌದು ಹೇಳಿ, ಏನು ವಿಷಯ ಅಂತ ತಿಳ್ಕೊಬಹುದಾ?
+Karthik: [fast] ಸೂಪರ್ ಮೇಡಂ! ನಿಮಗೆ ವರ್ಷಕ್ಕೆ ಕೇವಲ ಹತ್ತು ಪಾಯಿಂಟ್ ಐದು ಪರ್ಸೆಂಟ್ ಇಂಟರೆಸ್ಟ್ ರೇಟ್‌ನಲ್ಲಿ ಪ್ರೀ ಅಪ್ರೂವ್ಡ್ ಲೋನ್ ಆಫರ್ ಬಂದಿದೆ.
+Bhavana: [happy] ಓ ಹೌದಾ! ನನ್ನ WhatsApp ನಂಬರ್‌ಗೆ ನಾಲ್ಕು ವರ್ಷದ EMI details ಕಳಿಸಿ, ಇವತ್ತು ಸಂಜೆ ಚೆಕ್ ಮಾಡಿ ತಿಳಿಸ್ತೀನಿ.</textarea>
+      </div>
+
+      <div class="row3">
+        <div>
+          <label for="tempInp">Temperature</label>
+          <input id="tempInp" type="number" step="0.02" min="0.55" max="1.0" value="0.72">
+        </div>
+        <div>
+          <label for="retriesInp">ASR Best-of-N Tries</label>
+          <input id="retriesInp" type="number" step="1" min="1" max="6" value="3">
+        </div>
+        <div>
+          <label for="seedInp">Random Seed</label>
+          <input id="seedInp" type="number" step="1" min="0" max="999999" value="42">
+        </div>
+      </div>
+
+      <label class="check-row">
+        <input id="asrCheck" type="checkbox" checked>
+        <span>Verify word pronunciation with <b>Whisper Kannada ASR</b> (auto-retries mumbled seeds)</span>
+      </label>
+
+      <button id="genBtn" class="primary-btn" type="button">Synthesize V5 Speech</button>
+    </div>
+
+    <div class="card">
+      <label>Generated Audio &amp; Whisper Kannada ASR Verification</label>
+      <audio id="audioPlayer" controls></audio>
+      <div><a id="dlLink" class="dl-link" href="#" style="display:none;" download>Download WAV (44.1 kHz)</a></div>
+
+      <div class="kpis">
+        <div class="kpi">
+          <div id="kpiAcc" class="v">—</div>
+          <div class="k">ASR Word Clarity (100 - CER)</div>
+        </div>
+        <div class="kpi">
+          <div id="kpiDur" class="v">—</div>
+          <div class="k">Audio Duration</div>
+        </div>
+        <div class="kpi">
+          <div id="kpiLat" class="v">—</div>
+          <div class="k">Synthesis Time</div>
+        </div>
+      </div>
+
+      <label>Clause-by-Clause Pronunciation &amp; Dynamic Mode Audit</label>
+      <div id="segList" class="seg-list">
+        <div class="seg" style="color:var(--muted);">Click <b>Synthesize V5 Speech</b> to generate audio and inspect the live Kannada ASR transcript for each clause.</div>
+      </div>
+
+      <label style="margin-top:14px;">REST API Example (<a href="/docs" target="_blank" style="color:var(--accent);">Open /docs Swagger UI</a>)</label>
+      <pre>POST http://127.0.0.1:8000/api/tts
+{
+  "speaker": "Bhavana",
+  "style": "auto_dynamic",
+  "asr_verify": true,
+  "max_retries": 3,
+  "text": "[normal] ನಮಸ್ಕಾರ! [fast] ನಾಳೆ morning meeting ಇದ್ಯಾ?"
+}</pre>
+    </div>
+  </div>
+</div>
+
+<script>
+(function() {
+  const tags = ["[normal]", "[fast]", "[slow]", "[loud]", "[soft]", "[happy]", "[sad]", "[anger]", "[surprise]", "[fear]", "[pause:0.4]"];
+  const presets = [
+    {
+      label: "Dynamic Pace + Shout",
+      speaker: "Karthik",
+      text: "[normal] ನಮಸ್ಕಾರ ಸ್ನೇಹಿತರೆ, ಇವತ್ತು ಬೆಂಗಳೂರಿನ ಟ್ರಾಫಿಕ್ ಬಗ್ಗೆ ಸಹಜವಾಗಿ ಮಾತಾಡೋಣ. [fast] ಬೆಳಿಗ್ಗೆ ಆಫೀಸ್‌ಗೆ late ಆದ್ರೆ ಎಷ್ಟೊಂದು ಗಡಿಬಿಡಿ ಆಗುತ್ತೆ ಅಲ್ವಾ! [loud] ಏಯ್ ರಾಜು, ನಿಲ್ಲಿಸು ಗಾಡಿನ, ಮುಂದೆ ಸಿಗ್ನಲ್ ರೆಡ್ ಆಗಿದೆ!! [pause:0.4] [slow] ರಸ್ತೆಯಲ್ಲಿ ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ಮತ್ತು ಜಾಗ್ರತೆಯಿಂದ ಹೋಗೋದು ತುಂಬಾ ಮುಖ್ಯ."
+    },
+    {
+      label: "Spoken Colloquial",
+      speaker: "Darshan",
+      text: "ಏನ್ ಮಚ್ಚಾ, ಇವತ್ತು ಸಂಜೆ ಫ್ರೀ ಇದ್ದೀಯಾ? ಬಾ ಕಾಫಿ ಕುಡ್ಕೊಂಡು ಸ್ವಲ್ಪ ಆರಾಮಾಗಿ ಮಾತಾಡೋಣ."
+    },
+    {
+      label: "Kanglish Office",
+      speaker: "Bhavana",
+      text: "ಬ್ರೋ, ಇವತ್ತು client call ಸ್ವಲ್ಪ late ಆಗುತ್ತೆ, ನಾನು meeting ಮುಗಿಸಿ ಆಮೇಲೆ WhatsApp ನಲ್ಲಿ update ಮಾಡ್ತೀನಿ ಸರಿನಾ?"
+    },
+    {
+      label: "Ottaksharas & Retroflex",
+      speaker: "Bhavana",
+      text: "ಸ್ವಚ್ಛಂದವಾಗಿ ಹಾರುವ ಹಕ್ಕಿಗಳ ಕಲರವ ಕೇಳಿ ಕೃಷ್ಣನ ಮನಸ್ಸಿಗೆ ಅತ್ಯಂತ ಉತ್ಸಾಹವಾಯಿತು, ಕಪ್ಪೆ ಕಪ್ಪು ಕುಪ್ಪಸ ಹಾಕಿ ಕುಪ್ಪಳಿಸಿತು."
+    },
+    {
+      label: "Formal Kannada",
+      speaker: "Nandini",
+      text: "ಕರ್ನಾಟಕದಾದ್ಯಂತ ಇಂದು ತಂತ್ರಜ್ಞಾನ ಮತ್ತು ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಕ್ಷೇತ್ರದಲ್ಲಿ ಹೊಸ ಸಂಶೋಧನೆಗಳು ವೇಗವಾಗಿ ನಡೆಯುತ್ತಿವೆ."
+    }
+  ];
+
+  let mode = "single";
+  const tabSingle = document.getElementById("tabSingle");
+  const tabDialogue = document.getElementById("tabDialogue");
+  const singlePane = document.getElementById("singlePane");
+  const dialoguePane = document.getElementById("dialoguePane");
+  const ttsText = document.getElementById("ttsText");
+  const dialogueText = document.getElementById("dialogueText");
+  const speakerSel = document.getElementById("speakerSel");
+  const styleSel = document.getElementById("styleSel");
+  const genBtn = document.getElementById("genBtn");
+  const segList = document.getElementById("segList");
+
+  tabSingle.addEventListener("click", () => {
+    mode = "single";
+    tabSingle.classList.add("active");
+    tabDialogue.classList.remove("active");
+    singlePane.style.display = "";
+    dialoguePane.style.display = "none";
+  });
+  tabDialogue.addEventListener("click", () => {
+    mode = "dialogue";
+    tabDialogue.classList.add("active");
+    tabSingle.classList.remove("active");
+    dialoguePane.style.display = "";
+    singlePane.style.display = "none";
+  });
+
+  const tagBar = document.getElementById("tagBar");
+  tags.forEach((tg) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "chip";
+    b.textContent = tg;
+    b.addEventListener("click", () => {
+      const s = ttsText.selectionStart || 0;
+      const e = ttsText.selectionEnd || 0;
+      const v = ttsText.value;
+      ttsText.value = v.slice(0, s) + tg + " " + v.slice(e);
+      ttsText.focus();
+      ttsText.selectionStart = ttsText.selectionEnd = s + tg.length + 1;
+    });
+    tagBar.appendChild(b);
+  });
+
+  const presetBar = document.getElementById("presetBar");
+  presets.forEach((p) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "preset-chip";
+    b.textContent = p.label;
+    b.addEventListener("click", () => {
+      speakerSel.value = p.speaker;
+      styleSel.value = "auto_dynamic";
+      ttsText.value = p.text;
+    });
+    presetBar.appendChild(b);
+  });
+
+  async function refreshHealth() {
+    try {
+      const r = await fetch("/api/health");
+      const d = await r.json();
+      const pill = document.getElementById("healthPill");
+      pill.textContent = d.status === "ready"
+        ? (d.device + " • VRAM " + d.vram_allocated_mib + "/" + d.vram_total_mib + " MiB • V5 Ready")
+        : "Loading model...";
+    } catch (_e) {
+      document.getElementById("healthPill").textContent = "Server offline";
+    }
+  }
+  refreshHealth();
+
+  function renderSegments(segments) {
+    segList.replaceChildren();
+    segments.forEach((s, idx) => {
+      const box = document.createElement("div");
+      box.className = "seg";
+
+      const top = document.createElement("div");
+      top.className = "seg-top";
+
+      const left = document.createElement("span");
+      const badge = document.createElement("span");
+      badge.className = "badge";
+      badge.textContent = s.speaker + " • " + s.mode;
+      left.appendChild(badge);
+      left.appendChild(document.createTextNode("  #" + (idx + 1) + " (" + s.duration_s + "s, try " + s.try_index + "/" + s.tries_run + ", voice_sim=" + s.voice_sim + ")"));
+
+      const right = document.createElement("span");
+      if (s.cer !== null && s.cer !== undefined) {
+        right.className = s.cer <= 0.14 ? "cer-good" : "cer-mid";
+        right.textContent = "CER " + (s.cer * 100).toFixed(1) + "% (" + s.accuracy_pct + "% clear)";
+      } else {
+        right.textContent = "ASR skipped";
+      }
+      top.appendChild(left);
+      top.appendChild(right);
+
+      const expLine = document.createElement("div");
+      const expStrong = document.createElement("strong");
+      expStrong.textContent = "Prompt: ";
+      expLine.appendChild(expStrong);
+      expLine.appendChild(document.createTextNode(s.normalized_text));
+
+      box.appendChild(top);
+      box.appendChild(expLine);
+
+      if (s.asr_transcript) {
+        const asrLine = document.createElement("div");
+        asrLine.style.color = "#cbd5e1";
+        asrLine.style.marginTop = "3px";
+        const asrStrong = document.createElement("strong");
+        asrStrong.textContent = "ASR Heard: ";
+        asrLine.appendChild(asrStrong);
+        asrLine.appendChild(document.createTextNode(s.asr_transcript));
+        box.appendChild(asrLine);
+      }
+      segList.appendChild(box);
+    });
+  }
+
+  genBtn.addEventListener("click", async () => {
+    genBtn.disabled = true;
+    genBtn.textContent = "Synthesizing & Verifying Pronunciation on GPU...";
+    try {
+      const temperature = parseFloat(document.getElementById("tempInp").value || "0.72");
+      const max_retries = parseInt(document.getElementById("retriesInp").value || "3", 10);
+      const seed = parseInt(document.getElementById("seedInp").value || "42", 10);
+      const asr_verify = document.getElementById("asrCheck").checked;
+
+      let url = "/api/tts";
+      let payload = null;
+      if (mode === "single") {
+        payload = {
+          text: ttsText.value,
+          speaker: speakerSel.value,
+          style: styleSel.value,
+          temperature,
+          seed,
+          asr_verify,
+          max_retries
+        };
+      } else {
+        url = "/api/dialogue";
+        const lines = dialogueText.value.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+        const turns = lines.map((line) => {
+          const idx = line.indexOf(":");
+          if (idx > 0 && idx < 20) {
+            return { speaker: line.slice(0, idx).trim(), text: line.slice(idx + 1).trim() };
+          }
+          return { speaker: "Bhavana", text: line };
+        });
+        payload = { turns, temperature, seed, asr_verify, max_retries };
+      }
+
+      const resp = await fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+      if (!resp.ok) {
+        const err = await resp.json().catch(() => ({ detail: resp.statusText }));
+        throw new Error(err.detail || "Synthesis failed");
+      }
+      const data = await resp.json();
+      const player = document.getElementById("audioPlayer");
+      player.src = data.audio_url + "?t=" + Date.now();
+      player.play().catch(() => {});
+
+      const dl = document.getElementById("dlLink");
+      dl.href = data.audio_url;
+      dl.style.display = "inline-block";
+
+      document.getElementById("kpiAcc").textContent = data.mean_accuracy_pct !== null
+        ? (data.mean_accuracy_pct + "% (CER " + (data.mean_cer * 100).toFixed(1) + "%)")
+        : "Unchecked";
+      document.getElementById("kpiDur").textContent = data.duration_s + " s";
+      document.getElementById("kpiLat").textContent = data.generation_time_s + " s";
+
+      renderSegments(data.segments || []);
+      refreshHealth();
+    } catch (err) {
+      alert("Error: " + err.message);
+    } finally {
+      genBtn.disabled = false;
+      genBtn.textContent = "Synthesize V5 Speech";
+    }
+  });
+})();
+</script>
+</body>
+</html>

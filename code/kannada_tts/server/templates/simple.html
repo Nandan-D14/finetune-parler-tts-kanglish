@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kannada Voice — Speak</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Kannada", sans-serif;
+    background: #0f172a; color: #f8fafc; padding: 20px;
+  }
+  .card {
+    width: 100%; max-width: 560px; background: #1e293b; border: 1px solid #334155;
+    border-radius: 16px; padding: 24px;
+  }
+  h1 { font-size: 1.3rem; margin: 0 0 4px; }
+  .sub { color: #94a3b8; font-size: 0.85rem; margin-bottom: 18px; }
+  label { display: block; font-size: 0.82rem; color: #94a3b8; margin: 12px 0 6px; font-weight: 600; }
+  select, textarea {
+    width: 100%; background: #0b1324; color: #f8fafc; border: 1px solid #334155;
+    border-radius: 10px; padding: 10px 12px; font-size: 1rem; font-family: inherit;
+  }
+  textarea { min-height: 130px; resize: vertical; line-height: 1.6; }
+  button {
+    width: 100%; margin-top: 16px; padding: 14px; border: none; border-radius: 10px;
+    background: #38bdf8; color: #082f49; font-weight: 700; font-size: 1.05rem; cursor: pointer;
+  }
+  button:hover { background: #0ea5e9; }
+  button:disabled { opacity: 0.55; cursor: wait; }
+  audio { width: 100%; margin-top: 16px; }
+  .status { margin-top: 10px; font-size: 0.85rem; color: #94a3b8; min-height: 1.2em; }
+  .status.err { color: #f87171; }
+  .foot { margin-top: 14px; font-size: 0.78rem; color: #64748b; }
+  .foot a { color: #38bdf8; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Kannada &amp; Kanglish Voice</h1>
+  <div class="sub">Type something, choose a voice, and press Speak.</div>
+
+  <label for="voice">Voice</label>
+  <select id="voice"></select>
+
+  <label for="text">Text</label>
+  <textarea id="text" maxlength="2500">ನಮಸ್ಕಾರ! ಇವತ್ತು ಹೇಗಿದ್ದೀರಾ? ನಾಳೆ morning meeting ಇದೆ, ಮರೀಬೇಡಿ.</textarea>
+
+  <button id="speak" type="button">Speak</button>
+  <audio id="player" controls></audio>
+  <div id="status" class="status"></div>
+  <div class="foot">Need speaking tags, dialogue or ASR details? Open the <a href="/">full studio</a>.</div>
+</div>
+
+<script>
+(function() {
+  const voiceSel = document.getElementById("voice");
+  const textEl = document.getElementById("text");
+  const btn = document.getElementById("speak");
+  const player = document.getElementById("player");
+  const statusEl = document.getElementById("status");
+
+  function setStatus(msg, isErr) {
+    statusEl.textContent = msg;
+    statusEl.className = isErr ? "status err" : "status";
+  }
+
+  fetch("/api/speakers")
+    .then((r) => r.json())
+    .then((d) => {
+      d.speakers.forEach((s) => {
+        const opt = document.createElement("option");
+        opt.value = s.id;
+        opt.textContent = s.id + " (" + s.gender + ")";
+        voiceSel.appendChild(opt);
+      });
+    })
+    .catch(() => setStatus("Could not reach the TTS server.", true));
+
+  btn.addEventListener("click", async () => {
+    const text = textEl.value.trim();
+    if (!text) { setStatus("Please type some text first.", true); return; }
+    btn.disabled = true;
+    btn.textContent = "Speaking...";
+    setStatus("Generating audio on GPU...", false);
+    try {
+      const resp = await fetch("/api/tts", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ text, speaker: voiceSel.value || "Bhavana", style: "auto_dynamic" })
+      });
+      if (!resp.ok) {
+        const err = await resp.json().catch(() => ({ detail: resp.statusText }));
+        throw new Error(typeof err.detail === "string" ? err.detail : "Synthesis failed");
+      }
+      const data = await resp.json();
+      player.src = data.audio_url + "?t=" + Date.now();
+      player.play().catch(() => {});
+      const acc = data.mean_accuracy_pct !== null ? " • clarity " + data.mean_accuracy_pct + "%" : "";
+      setStatus(data.duration_s + " s audio in " + data.generation_time_s + " s" + acc, false);
+    } catch (e) {
+      setStatus("Error: " + e.message, true);
+    } finally {
+      btn.disabled = false;
+      btn.textContent = "Speak";
+    }
+  });
+})();
+</script>
+</body>
+</html>
