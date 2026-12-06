@@ -1,0 +1,51 @@
+{
+  "speakers": {
+    "Kavya": "Bangalore Urban Female (S4258703800390358, CER=0.0032)",
+    "Pranav": "Urban Graduate Young Male (S4259673400363343, CER=0.0055)",
+    "Vikram": "Urban Post-Grad Animated Male (S4259355200305603, CER=0.011, pstd=33.8)",
+    "Suresh": "Crisp Studio Kannada Pronunciation Retention Anchor"
+  },
+  "modes": [
+    "energetic_storyteller",
+    "expressive_conversational",
+    "casual_calm",
+    "crisp_professional"
+  ],
+  "counts_by_speaker": {
+    "Kavya": 52,
+    "Pranav": 45,
+    "Vikram": 38
+  },
+  "urban_foundation_clips": 220,
+  "studio_pronunciation_anchors": 180,
+  "eval_clips": 18,
+  "train_minutes": 24.81,
+  "initial_eval_loss": 4.7798,
+  "best_eval_loss": 4.5853,
+  "history": [
+    {
+      "step": 0,
+      "eval_loss": 4.7798
+    },
+    {
+      "step": 96,
+      "epoch": 1,
+      "eval_loss": 4.6175
+    },
+    {
+      "step": 192,
+      "epoch": 2,
+      "eval_loss": 4.5939
+    },
+    {
+      "step": 288,
+      "epoch": 3,
+      "eval_loss": 4.5936
+    },
+    {
+      "step": 384,
+      "epoch": 4,
+      "eval_loss": 4.5853
+    }
+  ]
+}

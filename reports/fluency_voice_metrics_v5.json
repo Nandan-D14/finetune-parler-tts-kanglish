@@ -1,0 +1,302 @@
+[
+  {
+    "file": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v5_showcase\\01_Nandini_Female_V5_Human_Fluent_Call_1min.wav",
+    "duration_s": 82.11,
+    "turns": [
+      {
+        "turn": 1,
+        "speaker": "Nandini",
+        "mode": "expressive_conversational",
+        "duration_s": 8.49,
+        "stalls": 0,
+        "max_internal_gap_s": 0.2,
+        "voice_cosine_sim": 1.0
+      },
+      {
+        "turn": 2,
+        "speaker": "Nandini",
+        "mode": "expressive_conversational",
+        "duration_s": 13.24,
+        "stalls": 0,
+        "max_internal_gap_s": 0.325,
+        "voice_cosine_sim": 0.9722
+      },
+      {
+        "turn": 3,
+        "speaker": "Nandini",
+        "mode": "expressive_conversational",
+        "duration_s": 10.35,
+        "stalls": 0,
+        "max_internal_gap_s": 0.325,
+        "voice_cosine_sim": 0.9764
+      },
+      {
+        "turn": 4,
+        "speaker": "Nandini",
+        "mode": "expressive_conversational",
+        "duration_s": 8.75,
+        "stalls": 0,
+        "max_internal_gap_s": 0.325,
+        "voice_cosine_sim": 0.9721
+      },
+      {
+        "turn": 5,
+        "speaker": "Nandini",
+        "mode": "expressive_conversational",
+        "duration_s": 9.94,
+        "stalls": 0,
+        "max_internal_gap_s": 0.3,
+        "voice_cosine_sim": 0.9913
+      },
+      {
+        "turn": 6,
+        "speaker": "Nandini",
+        "mode": "expressive_conversational",
+        "duration_s": 15.42,
+        "stalls": 0,
+        "max_internal_gap_s": 0.3,
+        "voice_cosine_sim": 0.9838
+      },
+      {
+        "turn": 7,
+        "speaker": "Nandini",
+        "mode": "expressive_conversational",
+        "duration_s": 14.74,
+        "stalls": 0,
+        "max_internal_gap_s": 0.275,
+        "voice_cosine_sim": 0.9823
+      }
+    ]
+  },
+  {
+    "file": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v5_showcase\\02_Karthik_Male_V5_Human_Fluent_Call_1min.wav",
+    "duration_s": 72.2,
+    "turns": [
+      {
+        "turn": 1,
+        "speaker": "Karthik",
+        "mode": "expressive_conversational",
+        "duration_s": 7.33,
+        "stalls": 0,
+        "max_internal_gap_s": 0.2,
+        "voice_cosine_sim": 1.0
+      },
+      {
+        "turn": 2,
+        "speaker": "Karthik",
+        "mode": "expressive_conversational",
+        "duration_s": 12.28,
+        "stalls": 0,
+        "max_internal_gap_s": 0.3,
+        "voice_cosine_sim": 0.9286
+      },
+      {
+        "turn": 3,
+        "speaker": "Karthik",
+        "mode": "expressive_conversational",
+        "duration_s": 8.99,
+        "stalls": 0,
+        "max_internal_gap_s": 0.275,
+        "voice_cosine_sim": 0.9619
+      },
+      {
+        "turn": 4,
+        "speaker": "Karthik",
+        "mode": "expressive_conversational",
+        "duration_s": 7.13,
+        "stalls": 0,
+        "max_internal_gap_s": 0.25,
+        "voice_cosine_sim": 0.913
+      },
+      {
+        "turn": 5,
+        "speaker": "Karthik",
+        "mode": "expressive_conversational",
+        "duration_s": 10.33,
+        "stalls": 0,
+        "max_internal_gap_s": 0.25,
+        "voice_cosine_sim": 0.9852
+      },
+      {
+        "turn": 6,
+        "speaker": "Karthik",
+        "mode": "expressive_conversational",
+        "duration_s": 11.75,
+        "stalls": 0,
+        "max_internal_gap_s": 0.325,
+        "voice_cosine_sim": 0.9926
+      },
+      {
+        "turn": 7,
+        "speaker": "Karthik",
+        "mode": "expressive_conversational",
+        "duration_s": 13.22,
+        "stalls": 0,
+        "max_internal_gap_s": 0.325,
+        "voice_cosine_sim": 0.9805
+      }
+    ]
+  },
+  {
+    "file": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v5_showcase\\03_Two_Speaker_V5_Human_PhoneCall_Karthik_and_Nandini.wav",
+    "duration_s": 84.71,
+    "turns": [
+      {
+        "turn": 1,
+        "speaker": "Karthik",
+        "mode": "expressive_conversational",
+        "duration_s": 10.12,
+        "stalls": 0,
+        "max_internal_gap_s": 0.225,
+        "voice_cosine_sim": 1.0
+      },
+      {
+        "turn": 2,
+        "speaker": "Nandini",
+        "mode": "expressive_conversational",
+        "duration_s": 4.67,
+        "stalls": 0,
+        "max_internal_gap_s": 0.15,
+        "voice_cosine_sim": 1.0
+      },
+      {
+        "turn": 3,
+        "speaker": "Karthik",
+        "mode": "expressive_conversational",
+        "duration_s": 10.47,
+        "stalls": 0,
+        "max_internal_gap_s": 0.225,
+        "voice_cosine_sim": 0.977
+      },
+      {
+        "turn": 4,
+        "speaker": "Nandini",
+        "mode": "expressive_conversational",
+        "duration_s": 10.2,
+        "stalls": 0,
+        "max_internal_gap_s": 0.325,
+        "voice_cosine_sim": 0.9567
+      },
+      {
+        "turn": 5,
+        "speaker": "Karthik",
+        "mode": "expressive_conversational",
+        "duration_s": 11.44,
+        "stalls": 0,
+        "max_internal_gap_s": 0.25,
+        "voice_cosine_sim": 0.9688
+      },
+      {
+        "turn": 6,
+        "speaker": "Nandini",
+        "mode": "expressive_conversational",
+        "duration_s": 6.33,
+        "stalls": 0,
+        "max_internal_gap_s": 0.3,
+        "voice_cosine_sim": 0.9848
+      },
+      {
+        "turn": 7,
+        "speaker": "Karthik",
+        "mode": "expressive_conversational",
+        "duration_s": 11.93,
+        "stalls": 0,
+        "max_internal_gap_s": 0.275,
+        "voice_cosine_sim": 0.9856
+      },
+      {
+        "turn": 8,
+        "speaker": "Nandini",
+        "mode": "expressive_conversational",
+        "duration_s": 9.28,
+        "stalls": 0,
+        "max_internal_gap_s": 0.275,
+        "voice_cosine_sim": 0.9916
+      },
+      {
+        "turn": 9,
+        "speaker": "Karthik",
+        "mode": "expressive_conversational",
+        "duration_s": 8.07,
+        "stalls": 0,
+        "max_internal_gap_s": 0.25,
+        "voice_cosine_sim": 0.9856
+      }
+    ]
+  },
+  {
+    "file": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v5_showcase\\04_Darshan_V5_Human_Storyteller_1min.wav",
+    "duration_s": 46.47,
+    "turns": [
+      {
+        "turn": 1,
+        "speaker": "Darshan",
+        "mode": "energetic_storyteller",
+        "duration_s": 10.77,
+        "stalls": 0,
+        "max_internal_gap_s": 0.15,
+        "voice_cosine_sim": 1.0
+      },
+      {
+        "turn": 2,
+        "speaker": "Darshan",
+        "mode": "energetic_storyteller",
+        "duration_s": 10.86,
+        "stalls": 0,
+        "max_internal_gap_s": 0.325,
+        "voice_cosine_sim": 0.9094
+      },
+      {
+        "turn": 3,
+        "speaker": "Darshan",
+        "mode": "energetic_storyteller",
+        "duration_s": 12.4,
+        "stalls": 0,
+        "max_internal_gap_s": 0.2,
+        "voice_cosine_sim": 0.9611
+      },
+      {
+        "turn": 4,
+        "speaker": "Darshan",
+        "mode": "energetic_storyteller",
+        "duration_s": 11.85,
+        "stalls": 0,
+        "max_internal_gap_s": 0.25,
+        "voice_cosine_sim": 0.9765
+      }
+    ]
+  },
+  {
+    "file": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v5_showcase\\05_Bhavana_Female_V5_Calm_Human_Sample.wav",
+    "duration_s": 33.19,
+    "turns": [
+      {
+        "turn": 1,
+        "speaker": "Bhavana",
+        "mode": "casual_calm",
+        "duration_s": 9.31,
+        "stalls": 0,
+        "max_internal_gap_s": 0.275,
+        "voice_cosine_sim": 1.0
+      },
+      {
+        "turn": 2,
+        "speaker": "Bhavana",
+        "mode": "casual_calm",
+        "duration_s": 10.08,
+        "stalls": 0,
+        "max_internal_gap_s": 0.35,
+        "voice_cosine_sim": 0.9781
+      },
+      {
+        "turn": 3,
+        "speaker": "Bhavana",
+        "mode": "casual_calm",
+        "duration_s": 13.39,
+        "stalls": 0,
+        "max_internal_gap_s": 0.225,
+        "voice_cosine_sim": 0.9677
+      }
+    ]
+  }
+]

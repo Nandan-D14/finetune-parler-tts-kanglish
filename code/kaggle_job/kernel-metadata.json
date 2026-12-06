@@ -1,0 +1,19 @@
+{
+  "id": "nandan0d14/indic-parler-tts-kannada-pranav",
+  "id_no": 145559950,
+  "title": "Indic Parler-TTS Kannada Pranav",
+  "code_file": "train_pipeline.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "docker_image_pinning_type": "latest",
+  "dataset_sources": [
+    "nandan0d14/pranav-tts-hf-token"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

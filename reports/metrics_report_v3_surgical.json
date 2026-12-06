@@ -1,0 +1,41 @@
+{
+  "method": "Submodule-selective layer-wise LoRA weight surgery onto ai4bharat/indic-parler-tts-pretrained",
+  "source_adapter": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\cache\\best_lora_v3_multivoice",
+  "output_model_dir": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\final_model_v3_surgical",
+  "layer_schedule": {
+    "encoder_attn_all_layers": 0.0,
+    "lm_heads_9_codebooks": 0.0,
+    "layers_0_2": {
+      "self_attn": 0.25,
+      "ffn": 0.15
+    },
+    "layers_3_15_prosody_core": {
+      "self_attn": 0.5,
+      "ffn": 0.32
+    },
+    "layers_16_18": {
+      "self_attn": 0.22,
+      "ffn": 0.12
+    },
+    "layers_19_23_acoustic": {
+      "self_attn": 0.05,
+      "ffn": 0.0
+    }
+  },
+  "module_bucket_counts": {
+    "encoder_attn_zeroed_speaker_lock": 96,
+    "lm_heads_zeroed_crisp_codebooks": 1,
+    "early_layers_0_2_alignment": 18,
+    "mid_layers_3_15_prosody_core": 78,
+    "upper_mid_16_18_transition": 18,
+    "late_layers_19_23_acoustic_smooth": 30,
+    "unmatched": 0
+  },
+  "merge_seconds": 27.53,
+  "recommended_kannada_voices": {
+    "Male_1": "Suresh",
+    "Female_1": "Anu",
+    "Male_2": "Chetan",
+    "Female_2": "Vidya"
+  }
+}

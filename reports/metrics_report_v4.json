@@ -1,0 +1,74 @@
+{
+  "mode": "V4 Waveform-Fluency-Gated (max_internal_gap <= 180ms, zero Bidar/Hindi bleed) + Frozen encoder_attn/lm_heads Prosody LoRA",
+  "speakers": {
+    "Male_Primary": "Suresh (100% frozen encoder_attn speaker lock)",
+    "Female_Primary": "Anu (100% frozen encoder_attn speaker lock)",
+    "Additional_Native_Kannada": [
+      "Chetan",
+      "Vidya"
+    ]
+  },
+  "lora_architecture": {
+    "r": 32,
+    "alpha": 64,
+    "trained_modules": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.out_proj",
+      "fc1",
+      "fc2"
+    ],
+    "frozen_modules": [
+      "encoder_attn.*",
+      "lm_heads",
+      "layers.21..23",
+      "text_encoder"
+    ],
+    "layers_transformed": "0..20"
+  },
+  "raw_fluent_counts": {
+    "iv_fluent_male": 94,
+    "iv_fluent_female": 75,
+    "rasa_fluent_suresh": 170,
+    "rasa_fluent_anu": 170
+  },
+  "train_pairs_with_kanglish": 507,
+  "kanglish_aug_count": 30,
+  "eval_clips": 32,
+  "total_fluent_minutes": 37.84,
+  "iv_drop_stats": {
+    "district_or_hindi": 330,
+    "quality_or_cer": 1320,
+    "pause_gt_180ms": 782
+  },
+  "train_minutes": 18.2,
+  "initial_eval_loss": 3.8694,
+  "best_eval_loss": 3.8522,
+  "history": [
+    {
+      "step": 0,
+      "eval_loss": 3.8694
+    },
+    {
+      "step": 64,
+      "epoch": 1,
+      "eval_loss": 3.8527
+    },
+    {
+      "step": 128,
+      "epoch": 2,
+      "eval_loss": 3.8522
+    },
+    {
+      "step": 192,
+      "epoch": 3,
+      "eval_loss": 3.8551
+    },
+    {
+      "step": 256,
+      "epoch": 4,
+      "eval_loss": 3.8557
+    }
+  ]
+}

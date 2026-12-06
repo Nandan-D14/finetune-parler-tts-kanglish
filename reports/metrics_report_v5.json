@@ -1,0 +1,48 @@
+{
+  "mode": "V5 Crisp-Pronunciation + Natural Dynamic Human (lm_heads & layers.22..23 frozen to crisp Base, CER<=0.015 standard orthography, natural/fast/slow/loud/soft dynamic control)",
+  "human_speakers": {
+    "Nandini": "Bangalore Urban Graduate Female (S4258703800390358, CER=0.0032, SNR=57.8dB)",
+    "Bhavana": "Bangalore Urban Female (S4256696800330352, CER=0.0082, SNR=63.3dB)",
+    "Karthik": "Urban Graduate Young Male (S4259673400363343, CER=0.0053, SNR=58.6dB)",
+    "Darshan": "Urban Post-Grad Animated Storyteller Male (S4259355200305603, CER=0.0113, pstd=32.1Hz)"
+  },
+  "studio_emotion_anchors": {
+    "Suresh": 104,
+    "Anu": 104
+  },
+  "counts_by_speaker": {
+    "Nandini": 48,
+    "Bhavana": 40,
+    "Karthik": 33,
+    "Darshan": 25
+  },
+  "dynamic_mode_distribution": {
+    "natural": 64,
+    "soft": 1,
+    "loud": 19,
+    "slow": 21,
+    "fast": 22
+  },
+  "train_human_pairs": 230,
+  "kanglish_aug_count": 2,
+  "hindi_dropped": 2,
+  "slur_or_cer_dropped": 53,
+  "trimmed_stall_seconds": 14.64,
+  "max_post_compaction_gap_s": 0.72,
+  "human_clean_minutes": 19.16,
+  "eval_clips": 19,
+  "train_minutes": 6.88,
+  "initial_eval_loss": 4.4851,
+  "best_eval_loss": 4.4851,
+  "history": [
+    {
+      "step": 0,
+      "eval_loss": 4.4851
+    },
+    {
+      "step": 84,
+      "epoch": 1,
+      "eval_loss": 4.4861
+    }
+  ]
+}

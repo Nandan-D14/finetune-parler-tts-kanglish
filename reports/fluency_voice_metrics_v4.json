@@ -1,0 +1,269 @@
+[
+  {
+    "file": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v4_showcase\\01_Anu_Female_V4_Fluent_Call_1min.wav",
+    "duration_s": 69.59,
+    "turns": [
+      {
+        "turn": 1,
+        "speaker": "Anu",
+        "mode": "expressive_conversational",
+        "duration_s": 7.84,
+        "stalls": 0,
+        "max_internal_gap_s": 0.15,
+        "voice_cosine_sim": 1.0
+      },
+      {
+        "turn": 2,
+        "speaker": "Anu",
+        "mode": "expressive_conversational",
+        "duration_s": 10.22,
+        "stalls": 0,
+        "max_internal_gap_s": 0.175,
+        "voice_cosine_sim": 0.9724
+      },
+      {
+        "turn": 3,
+        "speaker": "Anu",
+        "mode": "expressive_conversational",
+        "duration_s": 8.9,
+        "stalls": 0,
+        "max_internal_gap_s": 0.175,
+        "voice_cosine_sim": 0.9822
+      },
+      {
+        "turn": 4,
+        "speaker": "Anu",
+        "mode": "expressive_conversational",
+        "duration_s": 7.34,
+        "stalls": 0,
+        "max_internal_gap_s": 0.225,
+        "voice_cosine_sim": 0.9803
+      },
+      {
+        "turn": 5,
+        "speaker": "Anu",
+        "mode": "expressive_conversational",
+        "duration_s": 9.03,
+        "stalls": 0,
+        "max_internal_gap_s": 0.15,
+        "voice_cosine_sim": 0.9886
+      },
+      {
+        "turn": 6,
+        "speaker": "Anu",
+        "mode": "expressive_conversational",
+        "duration_s": 12.07,
+        "stalls": 0,
+        "max_internal_gap_s": 0.2,
+        "voice_cosine_sim": 0.9748
+      },
+      {
+        "turn": 7,
+        "speaker": "Anu",
+        "mode": "expressive_conversational",
+        "duration_s": 13.01,
+        "stalls": 0,
+        "max_internal_gap_s": 0.15,
+        "voice_cosine_sim": 0.9727
+      }
+    ]
+  },
+  {
+    "file": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v4_showcase\\02_Suresh_Male_V4_Fluent_Call_1min.wav",
+    "duration_s": 71.43,
+    "turns": [
+      {
+        "turn": 1,
+        "speaker": "Suresh",
+        "mode": "expressive_conversational",
+        "duration_s": 7.49,
+        "stalls": 0,
+        "max_internal_gap_s": 0.175,
+        "voice_cosine_sim": 1.0
+      },
+      {
+        "turn": 2,
+        "speaker": "Suresh",
+        "mode": "expressive_conversational",
+        "duration_s": 11.39,
+        "stalls": 0,
+        "max_internal_gap_s": 0.2,
+        "voice_cosine_sim": 0.9716
+      },
+      {
+        "turn": 3,
+        "speaker": "Suresh",
+        "mode": "expressive_conversational",
+        "duration_s": 9.46,
+        "stalls": 0,
+        "max_internal_gap_s": 0.175,
+        "voice_cosine_sim": 0.9785
+      },
+      {
+        "turn": 4,
+        "speaker": "Suresh",
+        "mode": "expressive_conversational",
+        "duration_s": 7.46,
+        "stalls": 0,
+        "max_internal_gap_s": 0.175,
+        "voice_cosine_sim": 0.9684
+      },
+      {
+        "turn": 5,
+        "speaker": "Suresh",
+        "mode": "expressive_conversational",
+        "duration_s": 9.35,
+        "stalls": 0,
+        "max_internal_gap_s": 0.2,
+        "voice_cosine_sim": 0.9833
+      },
+      {
+        "turn": 6,
+        "speaker": "Suresh",
+        "mode": "expressive_conversational",
+        "duration_s": 11.96,
+        "stalls": 0,
+        "max_internal_gap_s": 0.175,
+        "voice_cosine_sim": 0.9914
+      },
+      {
+        "turn": 7,
+        "speaker": "Suresh",
+        "mode": "expressive_conversational",
+        "duration_s": 13.13,
+        "stalls": 0,
+        "max_internal_gap_s": 0.175,
+        "voice_cosine_sim": 0.9881
+      }
+    ]
+  },
+  {
+    "file": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v4_showcase\\03_Two_Speaker_V4_PhoneCall_Suresh_and_Anu.wav",
+    "duration_s": 78.38,
+    "turns": [
+      {
+        "turn": 1,
+        "speaker": "Suresh",
+        "mode": "expressive_conversational",
+        "duration_s": 7.68,
+        "stalls": 0,
+        "max_internal_gap_s": 0.175,
+        "voice_cosine_sim": 1.0
+      },
+      {
+        "turn": 2,
+        "speaker": "Anu",
+        "mode": "expressive_conversational",
+        "duration_s": 3.82,
+        "stalls": 0,
+        "max_internal_gap_s": 0.125,
+        "voice_cosine_sim": 1.0
+      },
+      {
+        "turn": 3,
+        "speaker": "Suresh",
+        "mode": "expressive_conversational",
+        "duration_s": 9.89,
+        "stalls": 0,
+        "max_internal_gap_s": 0.175,
+        "voice_cosine_sim": 0.9761
+      },
+      {
+        "turn": 4,
+        "speaker": "Anu",
+        "mode": "expressive_conversational",
+        "duration_s": 9.16,
+        "stalls": 0,
+        "max_internal_gap_s": 0.175,
+        "voice_cosine_sim": 0.9792
+      },
+      {
+        "turn": 5,
+        "speaker": "Suresh",
+        "mode": "expressive_conversational",
+        "duration_s": 10.76,
+        "stalls": 0,
+        "max_internal_gap_s": 0.175,
+        "voice_cosine_sim": 0.968
+      },
+      {
+        "turn": 6,
+        "speaker": "Anu",
+        "mode": "expressive_conversational",
+        "duration_s": 6.42,
+        "stalls": 0,
+        "max_internal_gap_s": 0.15,
+        "voice_cosine_sim": 0.9793
+      },
+      {
+        "turn": 7,
+        "speaker": "Suresh",
+        "mode": "expressive_conversational",
+        "duration_s": 11.81,
+        "stalls": 0,
+        "max_internal_gap_s": 0.175,
+        "voice_cosine_sim": 0.9678
+      },
+      {
+        "turn": 8,
+        "speaker": "Anu",
+        "mode": "expressive_conversational",
+        "duration_s": 8.74,
+        "stalls": 0,
+        "max_internal_gap_s": 0.15,
+        "voice_cosine_sim": 0.9706
+      },
+      {
+        "turn": 9,
+        "speaker": "Suresh",
+        "mode": "expressive_conversational",
+        "duration_s": 7.89,
+        "stalls": 0,
+        "max_internal_gap_s": 0.15,
+        "voice_cosine_sim": 0.9928
+      }
+    ]
+  },
+  {
+    "file": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v4_showcase\\04_Suresh_V4_Dynamic_Storyteller_1min.wav",
+    "duration_s": 50.88,
+    "turns": [
+      {
+        "turn": 1,
+        "speaker": "Suresh",
+        "mode": "energetic_storyteller",
+        "duration_s": 13.32,
+        "stalls": 0,
+        "max_internal_gap_s": 0.175,
+        "voice_cosine_sim": 1.0
+      },
+      {
+        "turn": 2,
+        "speaker": "Suresh",
+        "mode": "energetic_storyteller",
+        "duration_s": 11.5,
+        "stalls": 0,
+        "max_internal_gap_s": 0.15,
+        "voice_cosine_sim": 0.9624
+      },
+      {
+        "turn": 3,
+        "speaker": "Suresh",
+        "mode": "energetic_storyteller",
+        "duration_s": 12.48,
+        "stalls": 0,
+        "max_internal_gap_s": 0.2,
+        "voice_cosine_sim": 0.9874
+      },
+      {
+        "turn": 4,
+        "speaker": "Suresh",
+        "mode": "energetic_storyteller",
+        "duration_s": 12.99,
+        "stalls": 0,
+        "max_internal_gap_s": 0.175,
+        "voice_cosine_sim": 0.9761
+      }
+    ]
+  }
+]

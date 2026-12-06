@@ -1,0 +1,122 @@
+[
+  {
+    "id": "kn_01_local",
+    "category": "local_colloquial",
+    "text": "ಏನ್ ಗುರು, ಇವತ್ತು ಸಂಜೆ ಕಾಫಿ ಕುಡಿಯೋಕೆ ಬರ್ತೀಯಾ ಇಲ್ಲ ಮನೇಲೇ ಇರ್ತೀಯಾ?",
+    "description": "Pranav speaks in a natural, conversational tone at a moderate pace with a balanced pitch in a very clear, close-sounding studio recording with almost no background noise."
+  },
+  {
+    "id": "kn_02_local",
+    "category": "local_colloquial",
+    "text": "ಅವ್ನಿಗೆ ಎಷ್ಟ್ ಸಲ ಹೇಳಿದ್ರೂ ಕೇಳಲ್ಲಪ್ಪ, ಆಮೇಲೆ ನಮ್ ತಲೆ ತಿಂತಾನೆ!",
+    "description": "Pranav speaks in an expressive, conversational tone at a slightly fast pace in a very clear, close-sounding recording with no background noise."
+  },
+  {
+    "id": "kn_03_local",
+    "category": "local_colloquial",
+    "text": "ಸ್ವಲ್ಪ ನಿಧಾನಕ್ಕೆ ಮಾತಾಡಿ ಸರ್, ನಂಗೆ ನೀವ್ ಹೇಳಿದ್ದೇನೂ ಸರಿಯಾಗಿ ಕೇಳಿಸ್ಲಿಲ್ಲ.",
+    "description": "Pranav speaks in a polite, conversational tone at a moderate pace in a very clear, close-sounding studio recording with no background noise."
+  },
+  {
+    "id": "kn_04_local",
+    "category": "local_colloquial",
+    "text": "ಊಟ ಆಯ್ತಾ? ಬಿಸಿ ಬಿಸಿ ಮುದ್ದೆ ಮತ್ತೆ ನಾಟಿ ಕೋಳಿ ಸಾರು ರೆಡಿ ಇದೆ ಬಾ!",
+    "description": "Pranav speaks in a cheerful, energetic and friendly tone at a moderate pace in a very clear, close-sounding studio recording."
+  },
+  {
+    "id": "kn_05_kanglish_kn",
+    "category": "kanglish_kannada_script",
+    "text": "ಬೆಂಗಳೂರು ಟ್ರಾಫಿಕ್ ತುಂಬಾ ಜಾಸ್ತಿ ಇದೆ, ಸೋ ನಾನು ಮೆಟ್ರೋ ತಗೊಂಡು ಆಫೀಸ್‌ಗೆ ಬರ್ತೀನಿ.",
+    "description": "Pranav speaks in a natural, conversational tone at a moderate pace with a balanced pitch in a very clear, close-sounding studio recording with almost no background noise."
+  },
+  {
+    "id": "kn_06_kanglish_kn",
+    "category": "kanglish_kannada_script",
+    "text": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಮೊಬೈಲ್ ನಂಬರ್ ವೆರಿಫೈ ಮಾಡಿ, ಓಟಿಪಿ ಮೆಸೇಜ್ ಬಂದಿದ್ಯಾ ಚೆಕ್ ಮಾಡಿ.",
+    "description": "Pranav speaks clearly in a helpful command-style tone at a moderate pace in a very close-sounding studio recording with no background noise."
+  },
+  {
+    "id": "kn_07_kanglish_kn",
+    "category": "kanglish_kannada_script",
+    "text": "ನಮ್ಮ ಕಂಪನಿಯ ಹೊಸ ಪ್ರಾಜೆಕ್ಟ್ ಮೀಟಿಂಗ್ ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಹತ್ತೂವರೆ ಗಂಟೆಗೆ ಶೆಡ್ಯೂಲ್ ಆಗಿದೆ.",
+    "description": "Pranav delivers clear, articulate speech in a neutral informational tone at a moderate pace. Very clear audio with no background noise."
+  },
+  {
+    "id": "kn_08_kanglish_kn",
+    "category": "kanglish_kannada_script",
+    "text": "ಆನ್‌ಲೈನ್ ಪೇಮೆಂಟ್ ಫೇಲ್ ಆದ್ರೆ ಭಯ ಪಡ್ಬೇಡಿ, ಇಪ್ಪತ್ನಾಲ್ಕು ಗಂಟೆಯಲ್ಲಿ ರೀಫಂಡ್ ಆಗುತ್ತೆ.",
+    "description": "Pranav speaks in a calm, reassuring conversational tone at a moderate pace in a very clear, close-sounding studio recording."
+  },
+  {
+    "id": "kn_09_kanglish_mix",
+    "category": "kanglish_mixed_script",
+    "text": "ನಾಳೆ morning ಹತ್ತು ಗಂಟೆಗೆ client meeting ಇದೆ, laptop ಮರೀಬೇಡ.",
+    "description": "Pranav speaks in a natural, conversational tone at a moderate pace with a balanced pitch in a very clear, close-sounding studio recording with almost no background noise."
+  },
+  {
+    "id": "kn_10_kanglish_mix",
+    "category": "kanglish_mixed_script",
+    "text": "ನಿಮ್ಮ order confirm ಆಗಿದೆ, delivery partner ಇನ್ನೂ five minutes ನಲ್ಲಿ ಬರ್ತಾರೆ.",
+    "description": "Pranav speaks clearly in a helpful command-style tone at a moderate pace in a very close-sounding studio recording with no background noise."
+  },
+  {
+    "id": "kn_11_kanglish_mix",
+    "category": "kanglish_mixed_script",
+    "text": "ಈ weekend ನಾವೆಲ್ಲಾ Coorg trip ಹೋಗೋಣ್ವಾ ಅಥವಾ ಬೆಂಗಳೂರಲ್ಲೇ chill ಮಾಡೋಣ್ವಾ?",
+    "description": "Pranav speaks in a cheerful, conversational tone at a moderate pace in a very clear, close-sounding studio recording."
+  },
+  {
+    "id": "kn_12_kanglish_mix",
+    "category": "kanglish_mixed_script",
+    "text": "ಈ app ನಲ್ಲಿ voice quality ತುಂಬಾ natural ಮತ್ತೆ clear ಆಗಿದೆ.",
+    "description": "Pranav speaks in a natural, conversational tone at a moderate pace in a very clear, close-sounding studio recording with no background noise."
+  },
+  {
+    "id": "kn_13_twister",
+    "category": "ottakshara_twisters",
+    "text": "ಕಪ್ಪೆ ಕಪ್ಪು ಕುಪ್ಪಸ, ಕಚ್ಚಾ ಕೊಬ್ಬರಿ ಕಕ್ಕಾಬಿಕ್ಕಿ ಕೆಂಪು ಕುಂಕುಮ.",
+    "description": "Pranav delivers clear, articulate speech at a moderate pace in a very close-sounding studio recording with no background noise."
+  },
+  {
+    "id": "kn_14_ottakshara",
+    "category": "ottakshara_twisters",
+    "text": "ರಾಷ್ಟ್ರೀಯ ಸ್ವಾಸ್ಥ್ಯ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ ಸಂಸ್ಥೆಯ ಅಧ್ಯಕ್ಷರು ಸ್ಪಷ್ಟವಾಗಿ ಮಾತನಾಡಿದರು.",
+    "description": "Pranav delivers clear, articulate speech in a neutral informational tone at a moderate pace. Very clear audio with no background noise."
+  },
+  {
+    "id": "kn_15_retroflex",
+    "category": "ottakshara_twisters",
+    "text": "ಮಳೆಗಾಲದಲ್ಲಿ ಹಳ್ಳಿಗಳ ಕೊಳಗಳಲ್ಲೆಲ್ಲಾ ತಿಳಿನೀರು ತುಂಬಿ ತುಳುಕುತ್ತಿತ್ತು.",
+    "description": "Pranav narrates expressively in a warm storytelling tone at a moderate pace, captured in a very clear, close-sounding recording."
+  },
+  {
+    "id": "kn_16_sanskritic",
+    "category": "ottakshara_twisters",
+    "text": "ಸಂಸ್ಕೃತಿ, ಶ್ರದ್ಧೆ ಮತ್ತು ಕೃತಜ್ಞತೆಯಿಂದ ವ್ಯಕ್ತಿತ್ವದ ಸರ್ವತೋಮುಖ ಅಭಿವೃದ್ಧಿಯಾಗುತ್ತದೆ.",
+    "description": "Pranav delivers clear, articulate speech in a calm, composed tone at a moderate pace. Very clear audio with no background noise."
+  },
+  {
+    "id": "kn_17_happy",
+    "category": "standard_expressive",
+    "text": "ವಾವ್! ಕೊನೆಗೂ ನಮ್ಮ ತಂಡ ಫೈನಲ್ ಪಂದ್ಯದಲ್ಲಿ ಭರ್ಜರಿ ಜಯ ಸಾಧಿಸಿದೆ!",
+    "description": "Pranav speaks in an expressive, happy and energetic tone at a slightly fast pace in a very clear, close-sounding studio recording with no background noise."
+  },
+  {
+    "id": "kn_18_empathetic",
+    "category": "standard_expressive",
+    "text": "ಅಯ್ಯೋ ಪಾಪ, ಅಷ್ಟು ಕಷ್ಟಪಟ್ಟು ಮಾಡಿದ ಕೆಲಸ ಹೀಗಾಯ್ತಲ್ಲ ಅಂತ ತುಂಬಾ ಬೇಜಾರಾಯ್ತು.",
+    "description": "Pranav speaks in a soft, expressive and sad tone at a slightly slow pace in a very clear, close-sounding studio recording."
+  },
+  {
+    "id": "kn_19_command",
+    "category": "standard_expressive",
+    "text": "ಅಲೆಕ್ಸಾ, ಇವತ್ತಿನ ಬೆಂಗಳೂರಿನ ಹವಾಮಾನ ವರದಿ ಮತ್ತೆ ಪ್ರಮುಖ ಸುದ್ದಿಗಳನ್ನು ಓದು.",
+    "description": "Pranav speaks clearly in a helpful command-style tone at a moderate pace in a very close-sounding studio recording with no background noise."
+  },
+  {
+    "id": "kn_20_narration",
+    "category": "standard_expressive",
+    "text": "ಕರ್ನಾಟಕದ ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ದಟ್ಟವಾದ ಕಾಡುಗಳು ಜೀವವೈವಿಧ್ಯದ ಅಪೂರ್ವ ಕಣಜವಾಗಿವೆ.",
+    "description": "Pranav narrates expressively in a warm storytelling tone at a moderate pace, captured in a very clear, close-sounding recording."
+  }
+]

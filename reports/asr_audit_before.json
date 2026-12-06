@@ -1,0 +1,86 @@
+[
+  {
+    "file": "c:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v4_showcase\\demos\\01_local_spoken_kannada__Suresh_V4.wav",
+    "expected": "ಏನ್ ಮಚ್ಚಾ, ಇವತ್ತು ಸಂಜೆ ಫ್ರೀ ಇದ್ದೀಯಾ? ಬಾ ಕಾಫಿ ಕುಡ್ಕೊಂಡು ಸ್ವಲ್ಪ ಆರಾಮಾಗಿ ಮಾತಾಡೋಣ.",
+    "asr_heard": "ಏನ್ ಮಚ್ಚಾ ಇವತ್ತು ಸಂಜೆ ಫ್ರೀ ಇದ್ದಿಯಲ್ಲಿ ಕಾಫಿ ಕುಡಿಕೊಂಡು ಸ್ವಲ್ಪ ಆರಾಮಾಗಿ ಮಾತಾಡೋಣ",
+    "cer": 0.08
+  },
+  {
+    "file": "c:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v4_showcase\\demos\\02_kanglish_mixed_script__Anu_V4.wav",
+    "expected": "ಬ್ರೋ, ಇವತ್ತು ಕ್ಲೈಂಟ್ ಕಾಲ್ ಸ್ವಲ್ಪ ಲೇಟ್ ಆಗುತ್ತೆ, ನಾನು ಮೀಟಿಂಗ್ ಮುಗಿಸಿ ಆಮೇಲೆ ಅಪ್‌ಡೇಟ್ ಮಾಡ್ತೀನಿ ಸರಿನಾ?",
+    "asr_heard": "ಬ್ರೋ ಇವತ್ತು ಕ್ಲಾಯಿಂಗ್ ಕಾಲ್ಸ್ ಆಗುತ್ತೆ ನಾನು ಮೀಟಿಂಗ್ ಮುಗಿಸಿ ಆಮೇಲೆ ಅಪ್ಡೇಟ್ ಮಾಡ್ತೀನಿ ಸರಿನಾ",
+    "cer": 0.1505
+  },
+  {
+    "file": "c:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v4_showcase\\demos\\03_kanglish_kannada_script__Suresh_V4.wav",
+    "expected": "ಪ್ಲೀಸ್ ನನ್ನ ವಾಟ್ಸಾಪ್‌ಗೆ ಲೊಕೇಶನ್ ಶೇರ್ ಮಾಡು, ಇನ್ನ ಹತ್ತು ನಿಮಿಷದಲ್ಲಿ ಆಫೀಸ್ ರೀಚ್ ಆಗ್ತೀನಿ.",
+    "asr_heard": "ನಿಮಗೆ ನಿಮಗೆ ನಿಮಗೆ ನಿಮಗೆ ನಿಮಗೆ ನಿಮಗೆ ನಿಮಗೆ ನಿಮಗೆ ನಿಮಗೆ ನಿಮಗೆ ನಿಮಗೆ ನಿಮಗೆ ನಿಮಗೆ ನಿಮಗೆ ನಿಮಗೆ ನಿಮಗೆ ನಿಮಗೆ ನಿಮಗೆ ನಿಮಗೆ ನಿಮಗೆ ನಿಮಗೆ ನಿಮಗೆ ನಿ",
+    "cer": 1.321
+  },
+  {
+    "file": "c:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v4_showcase\\demos\\04_twisted_ottakshara_retroflex__Anu_V4.wav",
+    "expected": "ಸ್ವಚ್ಛಂದವಾಗಿ ಹಾರುವ ಹಕ್ಕಿಗಳ ಕಲರವ ಕೇಳಿ ಕೃಷ್ಣನ ಮನಸ್ಸಿಗೆ ಅತ್ಯಂತ ಉತ್ಸಾಹವಾಯಿತು, ಕಪ್ಪೆ ಕಪ್ಪು ಕುಪ್ಪಸ ಹಾಕಿ ಕುಪ್ಪಳಿಸಿತು.",
+    "asr_heard": "ಸ್ವಚ್ಛಂಗವಾಗಿ ಹಾರುವ ಹಕ್ಕಿಗಳ ಕಲರವ ಕೇಳಿ ಕೃಷ್ಣನ ಮನಸ್ಸಿಗೆ ಅತ್ಯಂತ ಉತ್ಸಾಹವಾಯಿತು ಕಪ್ಪೆಕಪ್ಪು ಕುಪ್ಪಳಿಸಿತು",
+    "cer": 0.1296
+  },
+  {
+    "file": "c:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v4_showcase\\demos\\05_expressive_happy_kannada__Suresh_V4.wav",
+    "expected": "ವಾವ್ ಸೂಪರ್! ಕೊನೆಗೂ ನಮ್ಮ ಟೀಮ್ ಪ್ರಾಜೆಕ್ಟ್ ಸಕ್ಸಸ್ ಆಯ್ತು, ನಂಗೆ ತುಂಬಾನೇ ಖುಷಿ ಆಗ್ತಿದೆ ಕಣೋ!",
+    "asr_heard": "ಸೂಪರ್ ಕೊನೆಗೂ ನಮ್ಮ ಟೀಮ್ ಪ್ರಾಜೆಕ್ಟ್ ಸಕ್ಸಸ್ ಆಯ್ತು ನನಗೆ ತುಂಬಾನೇ ಖುಷಿಯಾಗಿದೆ",
+    "cer": 0.1728
+  },
+  {
+    "file": "c:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v4_showcase\\demos\\06_standard_formal_kannada__Anu_V4.wav",
+    "expected": "ಕರ್ನಾಟಕದಾದ್ಯಂತ ಇಂದು ತಂತ್ರಜ್ಞಾನ ಮತ್ತು ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಕ್ಷೇತ್ರದಲ್ಲಿ ಹೊಸ ಸಂಶೋಧನೆಗಳು ವೇಗವಾಗಿ ನಡೆಯುತ್ತಿವೆ.",
+    "asr_heard": "ಕರ್ನಾಟಕದಾದ್ಯಂತ ಇಂದು ತಂತ್ರಜ್ಞಾನ ಮತ್ತು ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಕ್ಷೇತ್ರದಲ್ಲಿ ಹೊಸ ಸಂಶೋಧನೆಗಳು ವೇಗವಾಗಿ ನಡೆಯುತ್ತಿವೆ",
+    "cer": 0.0
+  },
+  {
+    "file": "c:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v5_showcase\\demos\\01_local_spoken_kannada__Karthik_V5.wav",
+    "expected": "ಏನ್ ಮಚ್ಚಾ, ಇವತ್ತು ಸಂಜೆ ಫ್ರೀ ಇದ್ದೀಯಾ? ಬಾ ಕಾಫಿ ಕುಡ್ಕೊಂಡು ಸ್ವಲ್ಪ ಆರಾಮಾಗಿ ಮಾತಾಡೋಣ.",
+    "asr_heard": "ನೀನು ಮಚ್ಚಾ ಇವತ್ತು ಸಂಜೆ ಕಾಫಿ ಕುಡಿಕೊಂಡು ಸ್ವಲ್ಪ ಆರಂಭಿಸಿ ಮಾತಾಡೋಣ",
+    "cer": 0.32
+  },
+  {
+    "file": "c:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v5_showcase\\demos\\02_kanglish_mixed_script__Nandini_V5.wav",
+    "expected": "ಬ್ರೋ, ಇವತ್ತು ಕ್ಲೈಂಟ್ ಕಾಲ್ ಸ್ವಲ್ಪ ಲೇಟ್ ಆಗುತ್ತೆ, ನಾನು ಮೀಟಿಂಗ್ ಮುಗಿಸಿ ಆಮೇಲೆ ಅಪ್‌ಡೇಟ್ ಮಾಡ್ತೀನಿ ಸರಿನಾ?",
+    "asr_heard": "ಬ್ರೋ ಇವತ್ತು ಕ್ಲಾಂಡ್ ಸರಿಯಾಗುತ್ತದೆ",
+    "cer": 0.7312
+  },
+  {
+    "file": "c:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v5_showcase\\demos\\03_kanglish_kannada_script__Karthik_V5.wav",
+    "expected": "ಪ್ಲೀಸ್ ನನ್ನ ವಾಟ್ಸಾಪ್‌ಗೆ ಲೊಕೇಶನ್ ಶೇರ್ ಮಾಡು, ಇನ್ನ ಹತ್ತು ನಿಮಿಷದಲ್ಲಿ ಆಫೀಸ್ ರೀಚ್ ಆಗ್ತೀನಿ.",
+    "asr_heard": "ನನ್ನ ವಾಟ್ಸಪ್ ಲೋಕೇಶನ್ ಮಾಡು ನಿಮಿಷದಲ್ಲಿ",
+    "cer": 0.5679
+  },
+  {
+    "file": "c:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v5_showcase\\demos\\04_twisted_ottakshara_retroflex__Nandini_V5.wav",
+    "expected": "ಸ್ವಚ್ಛಂದವಾಗಿ ಹಾರುವ ಹಕ್ಕಿಗಳ ಕಲರವ ಕೇಳಿ ಕೃಷ್ಣನ ಮನಸ್ಸಿಗೆ ಅತ್ಯಂತ ಉತ್ಸಾಹವಾಯಿತು, ಕಪ್ಪೆ ಕಪ್ಪು ಕುಪ್ಪಸ ಹಾಕಿ ಕುಪ್ಪಳಿಸಿತು.",
+    "asr_heard": "ಸ್ವಚ್ಛಂದವಾಗಿ ಹಾರುವ ಹಕ್ಕಿಗಳ ಕಲರವ ಕೇಳಿ ಕೃಷ್ಣನ ಮನಸ್ಸಿಗೆ ಅತ್ಯಂತ ಉತ್ಸಾಹವಾಯಿತು ಕಪ್ಪೆಕಪ್ಪು ಕುಪ್ಪಸ ಹಾಕಿ ಕುಪ್ಪಳಿಸಿತು",
+    "cer": 0.0093
+  },
+  {
+    "file": "c:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v5_showcase\\demos\\05_expressive_happy_kannada__Karthik_V5.wav",
+    "expected": "ವಾವ್ ಸೂಪರ್! ಕೊನೆಗೂ ನಮ್ಮ ಟೀಮ್ ಪ್ರಾಜೆಕ್ಟ್ ಸಕ್ಸಸ್ ಆಯ್ತು, ನಂಗೆ ತುಂಬಾನೇ ಖುಷಿ ಆಗ್ತಿದೆ ಕಣೋ!",
+    "asr_heard": "ಸೂಪರ್ ಕೊನೆಗೆ ನಮ್ಮ ಟೀಮ್ ಪ್ರಾಜೆಕ್ಟ್",
+    "cer": 0.6049
+  },
+  {
+    "file": "c:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v5_showcase\\demos\\06_standard_formal_kannada__Nandini_V5.wav",
+    "expected": "ಕರ್ನಾಟಕದಾದ್ಯಂತ ಇಂದು ತಂತ್ರಜ್ಞಾನ ಮತ್ತು ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಕ್ಷೇತ್ರದಲ್ಲಿ ಹೊಸ ಸಂಶೋಧನೆಗಳು ವೇಗವಾಗಿ ನಡೆಯುತ್ತಿವೆ.",
+    "asr_heard": "ಸದಾಟಕದಾದ್ಯಂತ ಇಂದು ತಂತ್ರಜ್ಞಾನ ಮತ್ತು ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಕ್ಷೇತ್ರದಲ್ಲಿ ಹೊಸ ಸಂಶೋಧನೆಗಳು ವೇಗವಾಗಿ ನಡೆಯುತ್ತಿವೆ",
+    "cer": 0.0396
+  },
+  {
+    "file": "c:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v5_showcase\\01_Nandini_Female_V5_Human_Fluent_Call_1min.wav",
+    "expected": null,
+    "asr_heard": "ನಮಸ್ಕಾರ ಥ್ಯಾಂಕ್ಯೂ ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಲಕ್ಷ್ಮಿ ಇಂಟರೆಸ್ಟ್ ರೇಟ್ ಬಗ್ಗೆ ಬೇಕಂದ್ರೆ ನಿಮಗೆ ವರ್ಷಕ್ಕೆ ಕೇವಲ ಹತ್ತು ಪಾಯಿಂಟ್ ಇದು ಪರ್ಫೆಕ್ಟ್ ಇದಕ್ಕೆ ಕೊಡಬೇಕಾಗಿಲ್ಲ ನಿಮಗೆ ಯಾವ ಟೈಮ್ ಓಕೆ ಅಂತ ಮೆಸೇಜ್ ಮಾಡಿದರೆ ನಾನೇ ಕಾಲ್ಬ್ಯಾಕ್ ಮಾಡಿ",
+    "cer": null
+  },
+  {
+    "file": "c:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v5_showcase\\02_Karthik_Male_V5_Human_Fluent_Call_1min.wav",
+    "expected": null,
+    "asr_heard": "ನಮಸ್ಕಾರ ಕರ್ತಿಕ್ ಮಾತಾಡುತ್ತಿರುವುದು ಕರ್ನಾಟಕ ಫೈನಾನ್ಸ್ ಬ್ಯಾಂಕ್ ಇವಾಗ ಮಾತಾಡಕ್ಕೆ ನಿಮಗೆ ಎರಡು ಟೈಮ್ ಇದ್ದ ಒಂದು ಐದು ಲಕ್ಷ ಸಾಕಾಗುತ್ತದೆ ಅಥವಾ ಎಂಟರಿಂದ ಹತ್ತು ಲಕ್ಷದವರೆಗೂ ನೋಡುತ್ತಿದ್ದಾರೆ ತುಂಬಾ ಕಡಿಮೆ ರೇಟ್ಸರ್ ಪರ್ಫೆಕ್ಟ್ ಇದಕ್ಕೆ ಬೇಕಾಗಿಲ್ಲ ಬಾಯಿ ಸ್ಟೇಪ್ ಪ್ರೋಸೆಸ್ ಕಂಪ್ಲೀಟ್ ಮಾಡ್ತೀನಿ ಸರ್ ನಿಮ್ಮ ಆಮೂಲ್ಯವಾದ ಸಮಯ ಕೊಟ್ಟಿದ್ದಕ್ಕೆ ತುಂಬಾ ಧನ್ಯವಾದಗಳು",
+    "cer": null
+  }
+]

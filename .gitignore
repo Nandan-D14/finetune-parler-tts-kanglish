@@ -1,0 +1,27 @@
+# Environment & secrets (never commit)
+.env
+.env.*
+.secrets/
+kaggle.json
+
+# Hugging Face local download cache
+.cache/
+
+# Python / virtualenvs
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Model weights & generated outputs
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.wav
+outputs/
+kaggle_output/
+audio_code_tmp/
+tmp_dataset_audio/

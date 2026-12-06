@@ -1,0 +1,57 @@
+{
+  "speaker_name": "Pranav",
+  "anchor_speaker_id": "S4256603800333026",
+  "dataset": "ai4bharat/IndicVoices_R",
+  "mode": "V2 Two-Phase Extempore Prosody + Pranav Voice Lock-in (bf16 Decoder LoRA r=64, alpha=128)",
+  "pranav_raw_clips": 93,
+  "pranav_expanded_pairs": 202,
+  "std_to_spoken_pairs": 92,
+  "kanglish_pairs": 17,
+  "foundation_extempore_clips": 359,
+  "eval_clips": 14,
+  "train_minutes": 22.28,
+  "initial_eval_loss": 4.6974,
+  "best_eval_loss": 4.2945,
+  "history": [
+    {
+      "step": 0,
+      "phase": "init",
+      "eval_loss": 4.6974
+    },
+    {
+      "step": 96,
+      "phase": "PhaseA_Prosody_ep1",
+      "eval_loss": 4.2945
+    },
+    {
+      "step": 192,
+      "phase": "PhaseA_Prosody_ep2",
+      "eval_loss": 4.3242
+    },
+    {
+      "step": 218,
+      "phase": "PhaseB_Pranav_ep1",
+      "eval_loss": 4.3566
+    },
+    {
+      "step": 244,
+      "phase": "PhaseB_Pranav_ep2",
+      "eval_loss": 4.361
+    },
+    {
+      "step": 270,
+      "phase": "PhaseB_Pranav_ep3",
+      "eval_loss": 4.3771
+    },
+    {
+      "step": 296,
+      "phase": "PhaseB_Pranav_ep4",
+      "eval_loss": 4.3841
+    },
+    {
+      "step": 322,
+      "phase": "PhaseB_Pranav_ep5",
+      "eval_loss": 4.3863
+    }
+  ]
+}

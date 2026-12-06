@@ -1,0 +1,564 @@
+{
+  "speaker_name": "Pranav",
+  "base_model": "ai4bharat/indic-parler-tts-pretrained",
+  "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "mode": "bf16 Decoder LoRA (r=32, alpha=64) merged to standalone ParlerTTSForConditionalGeneration",
+  "train_samples": 938,
+  "train_hours_base": 1.475,
+  "kanglish_augmented_rows": 38,
+  "eval_samples": 60,
+  "epochs": 4,
+  "train_minutes": 32.85,
+  "initial_eval_loss": 4.1106,
+  "best_eval_loss": 3.5279,
+  "audio_anomaly_flags": [],
+  "training_history": [
+    {
+      "step": 0,
+      "eval_loss": 4.1106
+    },
+    {
+      "step": 1,
+      "epoch": 1,
+      "train_loss": 4.252,
+      "lr": 7.499999999999999e-06,
+      "peak_vram_mib": 2064.1
+    },
+    {
+      "step": 15,
+      "epoch": 1,
+      "train_loss": 4.1596,
+      "lr": 0.0001125,
+      "peak_vram_mib": 2173.8
+    },
+    {
+      "step": 30,
+      "epoch": 1,
+      "train_loss": 3.8993,
+      "lr": 0.00014920812289357082,
+      "peak_vram_mib": 2177.5
+    },
+    {
+      "step": 45,
+      "epoch": 1,
+      "train_loss": 3.9001,
+      "lr": 0.00014509641940117413,
+      "peak_vram_mib": 2177.5
+    },
+    {
+      "step": 59,
+      "epoch": 1,
+      "eval_loss": 3.5666
+    },
+    {
+      "step": 60,
+      "epoch": 2,
+      "train_loss": 3.8251,
+      "lr": 0.00013766158585597023,
+      "peak_vram_mib": 2177.5
+    },
+    {
+      "step": 75,
+      "epoch": 2,
+      "train_loss": 3.8197,
+      "lr": 0.0001272560927407991,
+      "peak_vram_mib": 2177.5
+    },
+    {
+      "step": 90,
+      "epoch": 2,
+      "train_loss": 3.7227,
+      "lr": 0.00011437324352509199,
+      "peak_vram_mib": 2177.5
+    },
+    {
+      "step": 105,
+      "epoch": 2,
+      "train_loss": 3.7975,
+      "lr": 9.962378814101708e-05,
+      "peak_vram_mib": 2177.5
+    },
+    {
+      "step": 118,
+      "epoch": 2,
+      "eval_loss": 3.5365
+    },
+    {
+      "step": 120,
+      "epoch": 3,
+      "train_loss": 3.7253,
+      "lr": 8.370696855939226e-05,
+      "peak_vram_mib": 2177.5
+    },
+    {
+      "step": 135,
+      "epoch": 3,
+      "train_loss": 3.8142,
+      "lr": 6.737736913628986e-05,
+      "peak_vram_mib": 2177.5
+    },
+    {
+      "step": 150,
+      "epoch": 3,
+      "train_loss": 3.7673,
+      "lr": 5.1409143288628984e-05,
+      "peak_vram_mib": 2180.0
+    },
+    {
+      "step": 165,
+      "epoch": 3,
+      "train_loss": 3.7767,
+      "lr": 3.655931244001011e-05,
+      "peak_vram_mib": 2180.0
+    },
+    {
+      "step": 177,
+      "epoch": 3,
+      "eval_loss": 3.5279
+    },
+    {
+      "step": 180,
+      "epoch": 4,
+      "train_loss": 3.7986,
+      "lr": 2.3531877159844985e-05,
+      "peak_vram_mib": 2180.0
+    },
+    {
+      "step": 195,
+      "epoch": 4,
+      "train_loss": 3.8266,
+      "lr": 1.2944441914386708e-05,
+      "peak_vram_mib": 2180.0
+    },
+    {
+      "step": 210,
+      "epoch": 4,
+      "train_loss": 3.8255,
+      "lr": 5.2989356829883086e-06,
+      "peak_vram_mib": 2180.0
+    },
+    {
+      "step": 225,
+      "epoch": 4,
+      "train_loss": 3.8453,
+      "lr": 9.578165161969465e-07,
+      "peak_vram_mib": 2180.0
+    },
+    {
+      "step": 236,
+      "epoch": 4,
+      "train_loss": 3.6733,
+      "lr": 0.0,
+      "peak_vram_mib": 2180.0
+    },
+    {
+      "step": 236,
+      "epoch": 4,
+      "eval_loss": 3.5292
+    }
+  ],
+  "baseline_20": [
+    {
+      "id": "kn_01_local",
+      "category": "local_colloquial",
+      "text": "ಏನ್ ಗುರು, ಇವತ್ತು ಸಂಜೆ ಕಾಫಿ ಕುಡಿಯೋಕೆ ಬರ್ತೀಯಾ ಇಲ್ಲ ಮನೇಲೇ ಇರ್ತೀಯಾ?",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\baseline\\kn_01_local.wav",
+      "duration_sec": 4.818,
+      "gen_time_sec": 12.847,
+      "rms": 0.03923,
+      "peak": 0.21582
+    },
+    {
+      "id": "kn_02_local",
+      "category": "local_colloquial",
+      "text": "ಅವ್ನಿಗೆ ಎಷ್ಟ್ ಸಲ ಹೇಳಿದ್ರೂ ಕೇಳಲ್ಲಪ್ಪ, ಆಮೇಲೆ ನಮ್ ತಲೆ ತಿಂತಾನೆ!",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\baseline\\kn_02_local.wav",
+      "duration_sec": 4.214,
+      "gen_time_sec": 12.679,
+      "rms": 0.05064,
+      "peak": 0.3418
+    },
+    {
+      "id": "kn_03_local",
+      "category": "local_colloquial",
+      "text": "ಸ್ವಲ್ಪ ನಿಧಾನಕ್ಕೆ ಮಾತಾಡಿ ಸರ್, ನಂಗೆ ನೀವ್ ಹೇಳಿದ್ದೇನೂ ಸರಿಯಾಗಿ ಕೇಳಿಸ್ಲಿಲ್ಲ.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\baseline\\kn_03_local.wav",
+      "duration_sec": 6.409,
+      "gen_time_sec": 15.019,
+      "rms": 0.03744,
+      "peak": 0.24512
+    },
+    {
+      "id": "kn_04_local",
+      "category": "local_colloquial",
+      "text": "ಊಟ ಆಯ್ತಾ? ಬಿಸಿ ಬಿಸಿ ಮುದ್ದೆ ಮತ್ತೆ ನಾಟಿ ಕೋಳಿ ಸಾರು ರೆಡಿ ಇದೆ ಬಾ!",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\baseline\\kn_04_local.wav",
+      "duration_sec": 4.911,
+      "gen_time_sec": 10.908,
+      "rms": 0.05123,
+      "peak": 0.43359
+    },
+    {
+      "id": "kn_05_kanglish_kn",
+      "category": "kanglish_kannada_script",
+      "text": "ಬೆಂಗಳೂರು ಟ್ರಾಫಿಕ್ ತುಂಬಾ ಜಾಸ್ತಿ ಇದೆ, ಸೋ ನಾನು ಮೆಟ್ರೋ ತಗೊಂಡು ಆಫೀಸ್‌ಗೆ ಬರ್ತೀನಿ.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\baseline\\kn_05_kanglish_kn.wav",
+      "duration_sec": 5.492,
+      "gen_time_sec": 11.982,
+      "rms": 0.04926,
+      "peak": 0.37891
+    },
+    {
+      "id": "kn_06_kanglish_kn",
+      "category": "kanglish_kannada_script",
+      "text": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಮೊಬೈಲ್ ನಂಬರ್ ವೆರಿಫೈ ಮಾಡಿ, ಓಟಿಪಿ ಮೆಸೇಜ್ ಬಂದಿದ್ಯಾ ಚೆಕ್ ಮಾಡಿ.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\baseline\\kn_06_kanglish_kn.wav",
+      "duration_sec": 9.474,
+      "gen_time_sec": 20.482,
+      "rms": 0.05385,
+      "peak": 0.40234
+    },
+    {
+      "id": "kn_07_kanglish_kn",
+      "category": "kanglish_kannada_script",
+      "text": "ನಮ್ಮ ಕಂಪನಿಯ ಹೊಸ ಪ್ರಾಜೆಕ್ಟ್ ಮೀಟಿಂಗ್ ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಹತ್ತೂವರೆ ಗಂಟೆಗೆ ಶೆಡ್ಯೂಲ್ ಆಗಿದೆ.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\baseline\\kn_07_kanglish_kn.wav",
+      "duration_sec": 7.105,
+      "gen_time_sec": 16.14,
+      "rms": 0.01975,
+      "peak": 0.13965
+    },
+    {
+      "id": "kn_08_kanglish_kn",
+      "category": "kanglish_kannada_script",
+      "text": "ಆನ್‌ಲೈನ್ ಪೇಮೆಂಟ್ ಫೇಲ್ ಆದ್ರೆ ಭಯ ಪಡ್ಬೇಡಿ, ಇಪ್ಪತ್ನಾಲ್ಕು ಗಂಟೆಯಲ್ಲಿ ರೀಫಂಡ್ ಆಗುತ್ತೆ.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\baseline\\kn_08_kanglish_kn.wav",
+      "duration_sec": 6.107,
+      "gen_time_sec": 13.613,
+      "rms": 0.02215,
+      "peak": 0.20801
+    },
+    {
+      "id": "kn_09_kanglish_mix",
+      "category": "kanglish_mixed_script",
+      "text": "ನಾಳೆ morning ಹತ್ತು ಗಂಟೆಗೆ client meeting ಇದೆ, laptop ಮರೀಬೇಡ.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\baseline\\kn_09_kanglish_mix.wav",
+      "duration_sec": 5.538,
+      "gen_time_sec": 13.058,
+      "rms": 0.03406,
+      "peak": 0.23535
+    },
+    {
+      "id": "kn_10_kanglish_mix",
+      "category": "kanglish_mixed_script",
+      "text": "ನಿಮ್ಮ order confirm ಆಗಿದೆ, delivery partner ಇನ್ನೂ five minutes ನಲ್ಲಿ ಬರ್ತಾರೆ.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\baseline\\kn_10_kanglish_mix.wav",
+      "duration_sec": 4.946,
+      "gen_time_sec": 11.125,
+      "rms": 0.0609,
+      "peak": 0.33008
+    },
+    {
+      "id": "kn_11_kanglish_mix",
+      "category": "kanglish_mixed_script",
+      "text": "ಈ weekend ನಾವೆಲ್ಲಾ Coorg trip ಹೋಗೋಣ್ವಾ ಅಥವಾ ಬೆಂಗಳೂರಲ್ಲೇ chill ಮಾಡೋಣ್ವಾ?",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\baseline\\kn_11_kanglish_mix.wav",
+      "duration_sec": 5.132,
+      "gen_time_sec": 11.851,
+      "rms": 0.04187,
+      "peak": 0.26758
+    },
+    {
+      "id": "kn_12_kanglish_mix",
+      "category": "kanglish_mixed_script",
+      "text": "ಈ app ನಲ್ಲಿ voice quality ತುಂಬಾ natural ಮತ್ತೆ clear ಆಗಿದೆ.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\baseline\\kn_12_kanglish_mix.wav",
+      "duration_sec": 3.982,
+      "gen_time_sec": 9.141,
+      "rms": 0.04322,
+      "peak": 0.27344
+    },
+    {
+      "id": "kn_13_twister",
+      "category": "ottakshara_twisters",
+      "text": "ಕಪ್ಪೆ ಕಪ್ಪು ಕುಪ್ಪಸ, ಕಚ್ಚಾ ಕೊಬ್ಬರಿ ಕಕ್ಕಾಬಿಕ್ಕಿ ಕೆಂಪು ಕುಂಕುಮ.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\baseline\\kn_13_twister.wav",
+      "duration_sec": 4.795,
+      "gen_time_sec": 10.692,
+      "rms": 0.03203,
+      "peak": 0.24902
+    },
+    {
+      "id": "kn_14_ottakshara",
+      "category": "ottakshara_twisters",
+      "text": "ರಾಷ್ಟ್ರೀಯ ಸ್ವಾಸ್ಥ್ಯ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ ಸಂಸ್ಥೆಯ ಅಧ್ಯಕ್ಷರು ಸ್ಪಷ್ಟವಾಗಿ ಮಾತನಾಡಿದರು.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\baseline\\kn_14_ottakshara.wav",
+      "duration_sec": 5.375,
+      "gen_time_sec": 11.84,
+      "rms": 0.0418,
+      "peak": 0.40234
+    },
+    {
+      "id": "kn_15_retroflex",
+      "category": "ottakshara_twisters",
+      "text": "ಮಳೆಗಾಲದಲ್ಲಿ ಹಳ್ಳಿಗಳ ಕೊಳಗಳಲ್ಲೆಲ್ಲಾ ತಿಳಿನೀರು ತುಂಬಿ ತುಳುಕುತ್ತಿತ್ತು.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\baseline\\kn_15_retroflex.wav",
+      "duration_sec": 5.654,
+      "gen_time_sec": 12.052,
+      "rms": 0.03344,
+      "peak": 0.23535
+    },
+    {
+      "id": "kn_16_sanskritic",
+      "category": "ottakshara_twisters",
+      "text": "ಸಂಸ್ಕೃತಿ, ಶ್ರದ್ಧೆ ಮತ್ತು ಕೃತಜ್ಞತೆಯಿಂದ ವ್ಯಕ್ತಿತ್ವದ ಸರ್ವತೋಮುಖ ಅಭಿವೃದ್ಧಿಯಾಗುತ್ತದೆ.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\baseline\\kn_16_sanskritic.wav",
+      "duration_sec": 5.317,
+      "gen_time_sec": 11.306,
+      "rms": 0.04475,
+      "peak": 0.28125
+    },
+    {
+      "id": "kn_17_happy",
+      "category": "standard_expressive",
+      "text": "ವಾವ್! ಕೊನೆಗೂ ನಮ್ಮ ತಂಡ ಫೈನಲ್ ಪಂದ್ಯದಲ್ಲಿ ಭರ್ಜರಿ ಜಯ ಸಾಧಿಸಿದೆ!",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\baseline\\kn_17_happy.wav",
+      "duration_sec": 4.389,
+      "gen_time_sec": 9.481,
+      "rms": 0.0772,
+      "peak": 0.58984
+    },
+    {
+      "id": "kn_18_empathetic",
+      "category": "standard_expressive",
+      "text": "ಅಯ್ಯೋ ಪಾಪ, ಅಷ್ಟು ಕಷ್ಟಪಟ್ಟು ಮಾಡಿದ ಕೆಲಸ ಹೀಗಾಯ್ತಲ್ಲ ಅಂತ ತುಂಬಾ ಬೇಜಾರಾಯ್ತು.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\baseline\\kn_18_empathetic.wav",
+      "duration_sec": 5.782,
+      "gen_time_sec": 12.634,
+      "rms": 0.08016,
+      "peak": 0.55078
+    },
+    {
+      "id": "kn_19_command",
+      "category": "standard_expressive",
+      "text": "ಅಲೆಕ್ಸಾ, ಇವತ್ತಿನ ಬೆಂಗಳೂರಿನ ಹವಾಮಾನ ವರದಿ ಮತ್ತೆ ಪ್ರಮುಖ ಸುದ್ದಿಗಳನ್ನು ಓದು.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\baseline\\kn_19_command.wav",
+      "duration_sec": 6.467,
+      "gen_time_sec": 13.769,
+      "rms": 0.04108,
+      "peak": 0.25195
+    },
+    {
+      "id": "kn_20_narration",
+      "category": "standard_expressive",
+      "text": "ಕರ್ನಾಟಕದ ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ದಟ್ಟವಾದ ಕಾಡುಗಳು ಜೀವವೈವಿಧ್ಯದ ಅಪೂರ್ವ ಕಣಜವಾಗಿವೆ.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\baseline\\kn_20_narration.wav",
+      "duration_sec": 5.944,
+      "gen_time_sec": 12.942,
+      "rms": 0.05546,
+      "peak": 0.33789
+    }
+  ],
+  "finetuned_20": [
+    {
+      "id": "kn_01_local",
+      "category": "local_colloquial",
+      "text": "ಏನ್ ಗುರು, ಇವತ್ತು ಸಂಜೆ ಕಾಫಿ ಕುಡಿಯೋಕೆ ಬರ್ತೀಯಾ ಇಲ್ಲ ಮನೇಲೇ ಇರ್ತೀಯಾ?",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\finetuned\\kn_01_local.wav",
+      "duration_sec": 5.921,
+      "gen_time_sec": 13.411,
+      "rms": 0.04217,
+      "peak": 0.33398
+    },
+    {
+      "id": "kn_02_local",
+      "category": "local_colloquial",
+      "text": "ಅವ್ನಿಗೆ ಎಷ್ಟ್ ಸಲ ಹೇಳಿದ್ರೂ ಕೇಳಲ್ಲಪ್ಪ, ಆಮೇಲೆ ನಮ್ ತಲೆ ತಿಂತಾನೆ!",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\finetuned\\kn_02_local.wav",
+      "duration_sec": 4.005,
+      "gen_time_sec": 8.477,
+      "rms": 0.05293,
+      "peak": 0.36914
+    },
+    {
+      "id": "kn_03_local",
+      "category": "local_colloquial",
+      "text": "ಸ್ವಲ್ಪ ನಿಧಾನಕ್ಕೆ ಮಾತಾಡಿ ಸರ್, ನಂಗೆ ನೀವ್ ಹೇಳಿದ್ದೇನೂ ಸರಿಯಾಗಿ ಕೇಳಿಸ್ಲಿಲ್ಲ.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\finetuned\\kn_03_local.wav",
+      "duration_sec": 5.445,
+      "gen_time_sec": 11.544,
+      "rms": 0.021,
+      "peak": 0.20312
+    },
+    {
+      "id": "kn_04_local",
+      "category": "local_colloquial",
+      "text": "ಊಟ ಆಯ್ತಾ? ಬಿಸಿ ಬಿಸಿ ಮುದ್ದೆ ಮತ್ತೆ ನಾಟಿ ಕೋಳಿ ಸಾರು ರೆಡಿ ಇದೆ ಬಾ!",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\finetuned\\kn_04_local.wav",
+      "duration_sec": 4.992,
+      "gen_time_sec": 11.391,
+      "rms": 0.06912,
+      "peak": 0.66406
+    },
+    {
+      "id": "kn_05_kanglish_kn",
+      "category": "kanglish_kannada_script",
+      "text": "ಬೆಂಗಳೂರು ಟ್ರಾಫಿಕ್ ತುಂಬಾ ಜಾಸ್ತಿ ಇದೆ, ಸೋ ನಾನು ಮೆಟ್ರೋ ತಗೊಂಡು ಆಫೀಸ್‌ಗೆ ಬರ್ತೀನಿ.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\finetuned\\kn_05_kanglish_kn.wav",
+      "duration_sec": 5.48,
+      "gen_time_sec": 12.08,
+      "rms": 0.036,
+      "peak": 0.28516
+    },
+    {
+      "id": "kn_06_kanglish_kn",
+      "category": "kanglish_kannada_script",
+      "text": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಮೊಬೈಲ್ ನಂಬರ್ ವೆರಿಫೈ ಮಾಡಿ, ಓಟಿಪಿ ಮೆಸೇಜ್ ಬಂದಿದ್ಯಾ ಚೆಕ್ ಮಾಡಿ.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\finetuned\\kn_06_kanglish_kn.wav",
+      "duration_sec": 5.677,
+      "gen_time_sec": 17.439,
+      "rms": 0.07086,
+      "peak": 0.45508
+    },
+    {
+      "id": "kn_07_kanglish_kn",
+      "category": "kanglish_kannada_script",
+      "text": "ನಮ್ಮ ಕಂಪನಿಯ ಹೊಸ ಪ್ರಾಜೆಕ್ಟ್ ಮೀಟಿಂಗ್ ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಹತ್ತೂವರೆ ಗಂಟೆಗೆ ಶೆಡ್ಯೂಲ್ ಆಗಿದೆ.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\finetuned\\kn_07_kanglish_kn.wav",
+      "duration_sec": 4.957,
+      "gen_time_sec": 11.154,
+      "rms": 0.07743,
+      "peak": 0.38477
+    },
+    {
+      "id": "kn_08_kanglish_kn",
+      "category": "kanglish_kannada_script",
+      "text": "ಆನ್‌ಲೈನ್ ಪೇಮೆಂಟ್ ಫೇಲ್ ಆದ್ರೆ ಭಯ ಪಡ್ಬೇಡಿ, ಇಪ್ಪತ್ನಾಲ್ಕು ಗಂಟೆಯಲ್ಲಿ ರೀಫಂಡ್ ಆಗುತ್ತೆ.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\finetuned\\kn_08_kanglish_kn.wav",
+      "duration_sec": 6.049,
+      "gen_time_sec": 14.352,
+      "rms": 0.04502,
+      "peak": 0.35742
+    },
+    {
+      "id": "kn_09_kanglish_mix",
+      "category": "kanglish_mixed_script",
+      "text": "ನಾಳೆ morning ಹತ್ತು ಗಂಟೆಗೆ client meeting ಇದೆ, laptop ಮರೀಬೇಡ.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\finetuned\\kn_09_kanglish_mix.wav",
+      "duration_sec": 3.843,
+      "gen_time_sec": 10.973,
+      "rms": 0.05239,
+      "peak": 0.3418
+    },
+    {
+      "id": "kn_10_kanglish_mix",
+      "category": "kanglish_mixed_script",
+      "text": "ನಿಮ್ಮ order confirm ಆಗಿದೆ, delivery partner ಇನ್ನೂ five minutes ನಲ್ಲಿ ಬರ್ತಾರೆ.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\finetuned\\kn_10_kanglish_mix.wav",
+      "duration_sec": 5.399,
+      "gen_time_sec": 12.11,
+      "rms": 0.07807,
+      "peak": 0.50391
+    },
+    {
+      "id": "kn_11_kanglish_mix",
+      "category": "kanglish_mixed_script",
+      "text": "ಈ weekend ನಾವೆಲ್ಲಾ Coorg trip ಹೋಗೋಣ್ವಾ ಅಥವಾ ಬೆಂಗಳೂರಲ್ಲೇ chill ಮಾಡೋಣ್ವಾ?",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\finetuned\\kn_11_kanglish_mix.wav",
+      "duration_sec": 5.108,
+      "gen_time_sec": 10.841,
+      "rms": 0.06064,
+      "peak": 0.41406
+    },
+    {
+      "id": "kn_12_kanglish_mix",
+      "category": "kanglish_mixed_script",
+      "text": "ಈ app ನಲ್ಲಿ voice quality ತುಂಬಾ natural ಮತ್ತೆ clear ಆಗಿದೆ.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\finetuned\\kn_12_kanglish_mix.wav",
+      "duration_sec": 4.249,
+      "gen_time_sec": 9.017,
+      "rms": 0.04512,
+      "peak": 0.45312
+    },
+    {
+      "id": "kn_13_twister",
+      "category": "ottakshara_twisters",
+      "text": "ಕಪ್ಪೆ ಕಪ್ಪು ಕುಪ್ಪಸ, ಕಚ್ಚಾ ಕೊಬ್ಬರಿ ಕಕ್ಕಾಬಿಕ್ಕಿ ಕೆಂಪು ಕುಂಕುಮ.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\finetuned\\kn_13_twister.wav",
+      "duration_sec": 4.389,
+      "gen_time_sec": 9.187,
+      "rms": 0.05095,
+      "peak": 0.43359
+    },
+    {
+      "id": "kn_14_ottakshara",
+      "category": "ottakshara_twisters",
+      "text": "ರಾಷ್ಟ್ರೀಯ ಸ್ವಾಸ್ಥ್ಯ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ ಸಂಸ್ಥೆಯ ಅಧ್ಯಕ್ಷರು ಸ್ಪಷ್ಟವಾಗಿ ಮಾತನಾಡಿದರು.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\finetuned\\kn_14_ottakshara.wav",
+      "duration_sec": 5.457,
+      "gen_time_sec": 11.414,
+      "rms": 0.05022,
+      "peak": 0.35742
+    },
+    {
+      "id": "kn_15_retroflex",
+      "category": "ottakshara_twisters",
+      "text": "ಮಳೆಗಾಲದಲ್ಲಿ ಹಳ್ಳಿಗಳ ಕೊಳಗಳಲ್ಲೆಲ್ಲಾ ತಿಳಿನೀರು ತುಂಬಿ ತುಳುಕುತ್ತಿತ್ತು.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\finetuned\\kn_15_retroflex.wav",
+      "duration_sec": 4.214,
+      "gen_time_sec": 9.291,
+      "rms": 0.04552,
+      "peak": 0.23828
+    },
+    {
+      "id": "kn_16_sanskritic",
+      "category": "ottakshara_twisters",
+      "text": "ಸಂಸ್ಕೃತಿ, ಶ್ರದ್ಧೆ ಮತ್ತು ಕೃತಜ್ಞತೆಯಿಂದ ವ್ಯಕ್ತಿತ್ವದ ಸರ್ವತೋಮುಖ ಅಭಿವೃದ್ಧಿಯಾಗುತ್ತದೆ.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\finetuned\\kn_16_sanskritic.wav",
+      "duration_sec": 5.538,
+      "gen_time_sec": 11.448,
+      "rms": 0.06648,
+      "peak": 0.45898
+    },
+    {
+      "id": "kn_17_happy",
+      "category": "standard_expressive",
+      "text": "ವಾವ್! ಕೊನೆಗೂ ನಮ್ಮ ತಂಡ ಫೈನಲ್ ಪಂದ್ಯದಲ್ಲಿ ಭರ್ಜರಿ ಜಯ ಸಾಧಿಸಿದೆ!",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\finetuned\\kn_17_happy.wav",
+      "duration_sec": 5.933,
+      "gen_time_sec": 12.362,
+      "rms": 0.0749,
+      "peak": 0.54297
+    },
+    {
+      "id": "kn_18_empathetic",
+      "category": "standard_expressive",
+      "text": "ಅಯ್ಯೋ ಪಾಪ, ಅಷ್ಟು ಕಷ್ಟಪಟ್ಟು ಮಾಡಿದ ಕೆಲಸ ಹೀಗಾಯ್ತಲ್ಲ ಅಂತ ತುಂಬಾ ಬೇಜಾರಾಯ್ತು.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\finetuned\\kn_18_empathetic.wav",
+      "duration_sec": 5.979,
+      "gen_time_sec": 12.615,
+      "rms": 0.04023,
+      "peak": 0.28906
+    },
+    {
+      "id": "kn_19_command",
+      "category": "standard_expressive",
+      "text": "ಅಲೆಕ್ಸಾ, ಇವತ್ತಿನ ಬೆಂಗಳೂರಿನ ಹವಾಮಾನ ವರದಿ ಮತ್ತೆ ಪ್ರಮುಖ ಸುದ್ದಿಗಳನ್ನು ಓದು.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\finetuned\\kn_19_command.wav",
+      "duration_sec": 5.364,
+      "gen_time_sec": 11.507,
+      "rms": 0.07834,
+      "peak": 0.56641
+    },
+    {
+      "id": "kn_20_narration",
+      "category": "standard_expressive",
+      "text": "ಕರ್ನಾಟಕದ ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ದಟ್ಟವಾದ ಕಾಡುಗಳು ಜೀವವೈವಿಧ್ಯದ ಅಪೂರ್ವ ಕಣಜವಾಗಿವೆ.",
+      "wav_path": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\eval_samples\\finetuned\\kn_20_narration.wav",
+      "duration_sec": 5.538,
+      "gen_time_sec": 11.632,
+      "rms": 0.04092,
+      "peak": 0.26758
+    }
+  ]
+}

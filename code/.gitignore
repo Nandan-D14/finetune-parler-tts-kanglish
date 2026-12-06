@@ -1,0 +1,12 @@
+.venv/
+.secrets/
+__pycache__/
+*.pyc
+outputs/
+kaggle_output/
+audio_code_tmp/
+tmp_dataset_audio/
+*.safetensors
+*.bin
+*.pt
+*.wav

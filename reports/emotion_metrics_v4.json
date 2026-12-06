@@ -1,0 +1,82 @@
+[
+  {
+    "file": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v4_emotion_showcase\\01_Happy_Joyful__Anu.wav",
+    "speaker": "Anu",
+    "emotion": "happy",
+    "duration_s": 7.61,
+    "stalls": 0,
+    "max_internal_gap_s": 0.175
+  },
+  {
+    "file": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v4_emotion_showcase\\02_Sad_Heartbroken__Anu.wav",
+    "speaker": "Anu",
+    "emotion": "sad",
+    "duration_s": 8.31,
+    "stalls": 0,
+    "max_internal_gap_s": 0.2
+  },
+  {
+    "file": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v4_emotion_showcase\\03_Angry_Frustrated__Anu.wav",
+    "speaker": "Anu",
+    "emotion": "anger",
+    "duration_s": 7.54,
+    "stalls": 0,
+    "max_internal_gap_s": 0.2
+  },
+  {
+    "file": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v4_emotion_showcase\\04_Surprised_Amazed__Anu.wav",
+    "speaker": "Anu",
+    "emotion": "surprise",
+    "duration_s": 7.01,
+    "stalls": 0,
+    "max_internal_gap_s": 0.15
+  },
+  {
+    "file": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v4_emotion_showcase\\05_Fearful_Anxious__Anu.wav",
+    "speaker": "Anu",
+    "emotion": "fear",
+    "duration_s": 7.64,
+    "stalls": 0,
+    "max_internal_gap_s": 0.175
+  },
+  {
+    "file": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v4_emotion_showcase\\01_Happy_Joyful__Suresh.wav",
+    "speaker": "Suresh",
+    "emotion": "happy",
+    "duration_s": 7.98,
+    "stalls": 0,
+    "max_internal_gap_s": 0.15
+  },
+  {
+    "file": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v4_emotion_showcase\\02_Sad_Heartbroken__Suresh.wav",
+    "speaker": "Suresh",
+    "emotion": "sad",
+    "duration_s": 9.1,
+    "stalls": 0,
+    "max_internal_gap_s": 0.175
+  },
+  {
+    "file": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v4_emotion_showcase\\03_Angry_Frustrated__Suresh.wav",
+    "speaker": "Suresh",
+    "emotion": "anger",
+    "duration_s": 8.09,
+    "stalls": 0,
+    "max_internal_gap_s": 0.15
+  },
+  {
+    "file": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v4_emotion_showcase\\04_Surprised_Amazed__Suresh.wav",
+    "speaker": "Suresh",
+    "emotion": "surprise",
+    "duration_s": 7.57,
+    "stalls": 0,
+    "max_internal_gap_s": 0.225
+  },
+  {
+    "file": "C:\\Users\\jayanthachar\\OneDrive\\Desktop\\tts fine\\outputs\\v4_emotion_showcase\\05_Fearful_Anxious__Suresh.wav",
+    "speaker": "Suresh",
+    "emotion": "fear",
+    "duration_s": 7.63,
+    "stalls": 0,
+    "max_internal_gap_s": 0.175
+  }
+]
